@@ -19,14 +19,19 @@ Notes
 3 Add two brackets if the page name is the same as the entry, such as: Name of Page. Or, enclose the text in single brackets and the address in parentheses, such as: A Random Github Page.
 
 Proposed Projects
-#	Project	current votes
-1	Frasgird	1
-2	
-3	
-4	
-5	
-6	
-7	
-8	
-9
+*#* | Project                                           | # of team members 
+----|---------------------------------------------------|----------------------------
+1   | [[Frasgird]]                 | 1
+2   | (page link)               | 0
+3   | (page link)                          | 0
+4   | (page link)                                | 0
+5   | (page link)                   | 0
+6   | (page link)                  | 0
+7   | (page link)        | 0
+8   | (page link)                     | 0
+9   | (page link) | 0
+10  | (page link) | 0
+
+etc., etc.
+
 
