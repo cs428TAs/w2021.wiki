@@ -23,7 +23,7 @@ Proposed Projects
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                 | 1
 2   | [[My Cool Project]]              | 2
-3   | (page link)                          | 0
+3   | [[Clickable Commandline]]                     | 1
 4   | (page link)                                | 0
 5   | (page link)                   | 0
 6   | (page link)                  | 0
