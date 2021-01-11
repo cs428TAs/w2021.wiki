@@ -16,7 +16,7 @@ Notes
 
 2 Please keep the example line at the bottom of the list, update its number.
 
-3 Add two brackets if the page name is the same as the entry, such as: Name of Page. Or, enclose the text in single brackets and the address in parentheses, such as: A Random Github Page.
+3 Add two brackets if the page name is the same as the entry, such as: "[[Name of Page]]". 
 
 Proposed Projects
 *#* | Project                                           | # of team members 
