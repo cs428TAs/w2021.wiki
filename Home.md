@@ -22,7 +22,7 @@ Proposed Projects
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                 | 1
-2   | (page link)               | 0
+2   | [[My Cool Project]]              | 1
 3   | (page link)                          | 0
 4   | (page link)                                | 0
 5   | (page link)                   | 0
