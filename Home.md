@@ -3,7 +3,7 @@ Introduction
 This wiki hosts our Kickstarter. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 Instructions
-Create a new page from the wiki menu.1
+Create a new page from the wiki menu.
 Post information regarding your project.
 Edit this page.
 Add a new line at the bottom of the numbered list with your idea.2
@@ -14,9 +14,9 @@ Notes
 
 1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
 
-2 Please keep the example line at the bottom of the list, update its number.
+2 Please keep at least one example line at the bottom of the list.
 
-3 Add two brackets if the page name is the same as the entry (e.g., *[[WikiPage]]*).
+3 Enclose your wiki page name in double square brackets in the first column to link to that page.
 
 Proposed Projects
 *#* | Project                                           | # of team members 
