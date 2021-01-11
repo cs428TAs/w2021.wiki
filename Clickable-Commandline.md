@@ -6,5 +6,4 @@ The project would attempt to implement a terminal that could act as training whe
 * And possibly populating the command line with the command necessary to execute the user's intent based off of click
 
 Interested People
-***
-Gideon Stowell
+# Gideon Stowell
