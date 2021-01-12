@@ -27,7 +27,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 3   | [[Clickable Commandline]]                     | 1
 4   | [[Dating Ideas - Yelp Style]]                                | 2
 5   | [[Pool of Wishes Idea Generator]]                   | 2
-6   | (page link)                  | 0
+6   | [[Brandstacker]]                  | 1
 7   | (page link)        | 0
 8   | (page link)                     | 0
 9   | (page link) | 0
