@@ -11,3 +11,4 @@ We would still need to figure out first how to get our data so the app is usable
 
 People Interested:
 * Sam Meng
+* Justin Yu
