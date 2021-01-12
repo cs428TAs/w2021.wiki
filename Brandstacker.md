@@ -5,6 +5,7 @@ As for my part in the project, I have been doing lots of engineering related tas
 The founders are always asking me for people willing to participate and this class offers a special opportunity to work in a real-life development scenario and call it school. Additionally the founders are willing to offer connections and Letter of Recommendation to students who spend time working on the project. 
 
 The consumer website is live here (Not the application I have been developing):
+
 [Brandstacker](https://www.brndstckr.com/)
 
 Opportunities:
