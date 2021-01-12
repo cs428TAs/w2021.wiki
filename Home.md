@@ -23,13 +23,13 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                 | 1
-2   | [[My Cool Project]]              | 2
-3   | [[Clickable Commandline]]                     | 1
-4   | [[Dating Ideas - Yelp Style]]                                | 2
-5   | [[Pool of Wishes Idea Generator]]                   | 2
-6   | [[Brandstacker]]                  | 1
-7   | (page link)        | 0
-8   | (page link)                     | 0
+2   | [[Clickable Commandline]]                     | 1
+3   | [[Dating Ideas - Yelp Style]]                                | 2
+4   | [[Pool of Wishes Idea Generator]]                   | 2
+5   | [[Brandstacker]]                  | 1
+6   | (page link)        | 0
+7   | (page link)                     | 0
+8   | (page link) | 0
 9   | (page link) | 0
 10  | (page link) | 0
 
