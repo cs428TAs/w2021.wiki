@@ -22,4 +22,4 @@ Front End - UI
 
 
 
-People Interested: Katy Gates, Kyler Gates, Heeyeon Lee
+People Interested: Katy Gates, Kyler Gates, Heeyeon Lee, Conner Charles
