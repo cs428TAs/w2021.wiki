@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1   | [[Frasgird]]                 | 1
 2   | [[Clickable Commandline]]                     | 1
 3   | [[Dating Ideas - Yelp Style]]                                | 2
-4   | [[Pool of Wishes Idea Generator]]                   | 3
+4   | [[Pool of Wishes Idea Generator]]                   | 4
 5   | [[Brandstacker]]                  | 1
 6   | (page link)        | 0
 7   | (page link)                     | 0
