@@ -1,5 +1,5 @@
-# Think Tank
-Title may change with better ideas (Current Ideas include "Fish Wish", and "Pool of Wishes")
+# Fish Wish
+Title may change with better ideas (Current Ideas include "Think Tank", and "Fish Wish")
 ## Premise
 ### We are often faced with times where we have no time and too many ideas/wishes and other times where we have time but no ideas. This is an app to help solve that. With a rod in hand, fish out some ideas from the pool of wishes. 
  - The pool is filled with previous ideas and/or stock ideas as fish.
