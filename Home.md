@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1   | [[Frasgird]]                 | 1
 2   | [[My Cool Project]]              | 2
 3   | [[Clickable Commandline]]                     | 1
-4   | [[Dating Ideas - Yelp Style]]                                | 1
+4   | [[Dating Ideas - Yelp Style]]                                | 2
 5   | (page link)                   | 0
 6   | (page link)                  | 0
 7   | (page link)        | 0
