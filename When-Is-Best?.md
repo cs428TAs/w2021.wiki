@@ -32,4 +32,4 @@ We will use Node.js for the backend server, and Vue.js or React.js for the front
 # The Team
 
 People interested:
-* Trevin Avery
+* Trevin Avery, Heeyeon Lee
