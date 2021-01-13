@@ -2,7 +2,7 @@ A simple Jackbox ripoff... but better... kinda.
 
 Jackbox games are great fun for small to large groups. It is frequently the go-to party game. These games all follow one simple pattern: the game is shown on the computer screen, and everyone uses their phones as controllers. However, the existing system has some issues. Playing while social distancing can be difficult. Everyone needs to see the computer screen to play, which means the screen needs to be shared in order for others to join in. Additionally, when starting a new game, everyone has to join a new room, which can become irritating.
 
-Janecube (name subject to change) is a simple implementation of this same pattern (using phones to play the game), but is a free website where anyone can create or join a room. Once in a room, users can choose if their device is a screen or controller. This way, when social distancing, anyone can bring up the game screen on their own instead of having to join a screen share. Plus, when switching between games, the room will remain open, and users will not be required to rejoin, making for a much more pleasant experience.
+Jillcube (name subject to change) is a simple implementation of this same pattern (using phones to play the game), but is a free website where anyone can create or join a room. Once in a room, users can choose if their device is a screen or controller. This way, when social distancing, anyone can bring up the game screen on their own instead of having to join a screen share. Plus, when switching between games, the room will remain open, and users will not be required to rejoin, making for a much more pleasant experience.
 
 # Architecture
 
