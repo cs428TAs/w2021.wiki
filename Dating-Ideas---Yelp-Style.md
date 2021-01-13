@@ -13,3 +13,4 @@ People Interested:
 * Sam Meng
 * Justin Yu
 * Trevin Avery
+* Jackson Howe
