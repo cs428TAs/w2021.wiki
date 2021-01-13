@@ -27,7 +27,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 3   | [[Dating Ideas - Yelp Style]]                                | 2
 4   | [[Pool of Wishes Idea Generator]]                   | 5
 5   | [[Brandstacker]]                  | 1
-6   | (page link)        | 0
+6   | [[Covid Test Scheduler]]        | 1
 7   | (page link)                     | 0
 8   | (page link) | 0
 9   | (page link) | 0
