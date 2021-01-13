@@ -6,4 +6,4 @@ Essentially, all of the group members open their app/ web browser and connect to
 This idea is monetizable through affiliate links to movie streaming/ rental services and movie advertising.
 
 ## Interested People
-Jackson Howe
+* Jackson Howe
