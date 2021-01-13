@@ -3,5 +3,7 @@ How often (perhaps before the days of COVID) are you with a group of friends and
 
 Essentially, all of the group members open their app/ web browser and connect to the platform. The group host can indicate which streaming services/ rental platforms the group has access to. Then, the service will ask each person a couple of questions about interests, and will eventually hold a vote where each group member can vote in real-time on what movie to watch. The result will be a movie that is agreeable to everyone and available on a streaming service the host owns.
 
+This idea is monetizable through affiliate links to movie streaming/ rental services and movie advertising.
+
 ## Interested People
 Jackson Howe
