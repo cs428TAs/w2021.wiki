@@ -1,0 +1,35 @@
+# The Past
+
+[WhenIsGood.net](http://whenisgood.net/) is a well loved and frequently used tool. It is the "[bare-bones meeting scheduler](https://techcrunch.com/2008/06/27/when-is-good-the-bare-bones-meeting-scheduler/)" of the internet.
+
+Some of its most beloved features include:
+* Free to use
+* Doesn't require a login
+* Simple enough for anyone to use
+* Easy to coordinate for a single event, or recurring events
+
+However, this tool is lacking many modern features that have become essential today, such as:
+* An attractive and appealing design
+* Mobile device support
+* App integration for Slack, Discord, Google Calendar, and Outlook
+* Optional single sign on for easily editing responses
+
+# The Future
+
+We will build a modern version of this website that adds these missing features.
+
+* **Phase 1**: Create a simple website that schedules events without any login (basically just a better looking version of WhenIsGood.net).
+We will use Node.js for the backend server, and Vue.js or React.js for the frontend (both subject to change).
+
+* **Phase 2**: Add Slack app integration that allows the full creation of and response to events without leaving Slack.
+
+* **Phase 3**: Add email login and single sign on (Google and Facebook) options to the website to make editing responses easier (retaining the no login guest option).
+
+* **Phase 4**: Add Google Calendar and Outlook integration so users can see their existing events when selecting available times.
+
+* **Phase 5**: Add Discord app integration that allows the full creation of and response to events without leaving Discord.
+
+# The Team
+
+People interested:
+* Trevin Avery
