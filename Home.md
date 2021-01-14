@@ -26,7 +26,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 2   | [[Clickable Commandline]]                     | 1
 3   | [[Dating Ideas - Yelp Style]]                                | 6
 4   | [[Pool of Wishes Idea Generator]]                   | 9
-5   | [[Brandstacker]]                  | 1
+5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
 7   | [[Library of Peers]]                     | 10
 8   | [[Phrase Fox]] | 3
