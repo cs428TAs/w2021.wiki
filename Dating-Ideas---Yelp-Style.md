@@ -16,3 +16,4 @@ People Interested:
 * Jackson Howe
 * Chayston Wood
 * Christian Lewis
+* Zach Richards
