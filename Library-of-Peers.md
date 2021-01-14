@@ -49,4 +49,4 @@ If we have time, we'll add this functionality:
 
 ## Join Us!
 
-People interested: Matthew Cheney, Sam Johnson, Steven Egan, Sam Smith, Heeyeon Lee
+People interested: Matthew Cheney, Sam Johnson, Steven Egan, Sam Smith, Heeyeon Lee, Spencer Meredith, Zack Battenfield
