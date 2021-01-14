@@ -6,5 +6,5 @@ Technical-ish Details:
  - It would cool if this wasn't only a code editor but also a repo of coding problems that the voice-to-text editor could facilitate the user in solving.
  - Voice-to-text would be complimentary to regular text with your hands in the editor.
 
-People Interested In This Project:
+People Interested:
  - Josh Beatty
