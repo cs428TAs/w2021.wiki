@@ -3,5 +3,6 @@ Picture this. You head to your car to begin your normal day. You turn on your ca
 Fortunately, you can be a part of the solution. The app uFixIt aims to put an end to the opacity of the mechanic world. uFixIt will be the uber, doordash, airbnb of the car industry. With uFixIt, a user will be able to send out a request in the app stating what is wrong with their car. Whether the user just needs the code for the check engine light, an oil change, or a change of sparkplugs, the user can send out a request to the community of uFixIt mechanics. After the user sends out a request, those in the community who have signed up as "mechanics" will be able to choose if they want to help with the issue. The app will have a set price for certain repairs to a car so that the user sending the request knows immediately how much it will cost to have their issue resolved. The app will connect whoever accepts the job and whoever sent out the request to allow them to coordinate a time and place for repair. The uFixIt mechanic will arrive, get the work done, and leave the customer happy and satisfied using a quick, efficient, transparent process.
 
 
-
+People interesterd: 
+- Brandon Scott
   
