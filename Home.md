@@ -36,7 +36,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 12  | [[Code With Your Voice]] | 1
 13  | [[Mobile Docker]] | 1
 14  | [[Autonomous Machine Learning with Selenium]] | 1
-15  | (page link) | 0
+15  | [[uFixIt]] | 1
 16  | (page link) | 0
 17  | (page link) | 0
 18  | (page link) | 0
