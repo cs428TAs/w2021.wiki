@@ -22,7 +22,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                 | 1
+1   | [[Frasgird]]                 | 2
 2   | [[Clickable Commandline]]                     | 1
 3   | [[Dating Ideas - Yelp Style]]                                | 7
 4   | [[Pool of Wishes Idea Generator]]                   | 9
