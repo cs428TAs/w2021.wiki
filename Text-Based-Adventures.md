@@ -2,7 +2,7 @@ I have a dream where we create all sorts of beautiful things inside of a command
 
 Some ideas include
 - The traditional text-based adventure game, where the environments are described to the player and they type commands through the command line.
-- Some kind of pet simulator, where you choose when/what to feed your pet and see how it grows and develops (like a tamagachi or something)
+- Some kind of pet simulator, where you choose when/what to feed your pet and see how it grows and develops (like a tamagotchi or something)
 - We could use free API's to spice things up. [https://github.com/public-apis/public-apis](https://github.com/public-apis/public-apis)
 - Something that tells you the weather.
 - Something that tells you whether its Christmas or not.
