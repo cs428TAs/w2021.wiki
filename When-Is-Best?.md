@@ -39,3 +39,4 @@ People interested:
 * Zack Battenfield
 * JT Taylor
 * Lucas Barnes
+* Sam Smith
