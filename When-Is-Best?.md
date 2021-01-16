@@ -38,3 +38,4 @@ People interested:
 * Spencer Meredith
 * Zack Battenfield
 * JT Taylor
+* Lucas Barnes
