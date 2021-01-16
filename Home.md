@@ -40,9 +40,10 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 16  | [[What Should We Eat?]] | 5
 17  | [[Text-Based Adventures]] | 1
 18  | [[Trip Planner]] | 1
-18  | (page link) | 0
-19  | (page link) | 0
+19  | [[Eat This Not That]] | 1
 20  | (page link) | 0
+21  | (page link) | 0
+22  | (page link) | 0
 
 etc., etc.
 
