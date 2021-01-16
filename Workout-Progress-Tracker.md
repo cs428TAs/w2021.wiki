@@ -14,3 +14,7 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Notifications to tell you to go exercise at scheduled times.
 - Any other cool/helpful ideas you have
 - Get a buff celebrity to endorse the app
+
+
+People Interested:
+Jordan Gruenewald
