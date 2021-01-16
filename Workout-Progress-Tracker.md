@@ -16,5 +16,5 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Get a buff celebrity to endorse the app
 
 
-People Interested:
+### People Interested:
 Jordan Gruenewald
