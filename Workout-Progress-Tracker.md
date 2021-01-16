@@ -1,0 +1,16 @@
+## Idea
+I recently started going to the gym a lot more frequently and sometimes it's hard to feel like I'm making any progress or improvements. I look back to when I first started going to the gym and I remember that I my strength was.... minimal. I think it would be really nice to have an app where you can keep track of your progress over time. There are a lot of apps for various fitness and lifestyle things, but most require some sort of subscription (as a poor college student, I'm not about that) and don't quite have all of what I'm looking for. I want to take various aspects of different apps and put them into one.
+
+### Features
+- Create a weekly workout schedule with custom workouts.
+- For each exercise, you should be able to update the weight or time that you rep. Every time you update it, it stores it. Using this, it can graph your progression over time.
+- Edit/remove updated weights/times for when you accidentally put in the wrong thing (so you don't skew your graph).
+- Have a section to track and graph your weight
+
+### Future Features
+- Predefined workouts for various goals
+- A diet tracking section (calorie counter)
+- Stopwatch that you can use that will auto update your progress upon finishing exercise.
+- Notifications to tell you to go exercise at scheduled times.
+- Any other cool/helpful ideas you have
+- Get a buff celebrity to endorse the app
