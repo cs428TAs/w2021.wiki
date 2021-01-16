@@ -24,3 +24,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 
 ### People Interested
 * Jacob Ridgwell (Me)
+* Lucas Barnes
