@@ -42,7 +42,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 18  | [[Trip Planner]] | 1
 19  | [[Eat This Not That]] | 1
 20  | [[Driving Route Weather]] | 1
-21  | (page link) | 0
+21  | [[Workout Progress Tracker]] | 1
 22  | (page link) | 0
 
 etc., etc.
