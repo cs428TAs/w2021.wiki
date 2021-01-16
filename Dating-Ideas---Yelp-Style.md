@@ -19,3 +19,4 @@ People Interested:
 * Zach Richards
 * Jared Swensen
 * Joseph Gillespie
+* Brandon Scott
