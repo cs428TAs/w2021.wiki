@@ -6,4 +6,4 @@ What should we eat? is a really simple idea. People have a hard time choosing, o
 - Really it's a pretty simple idea, so we can make a whole host of different approaches work. Members of the team can decide what they feel best about
 
 ## People interested
-Joseph Nelson, JT Taylor, Jared Swensen, Bronwen May, Josh Beatty, Chayston Wood
+Joseph Nelson, JT Taylor, Jared Swensen, Bronwen May, Josh Beatty, Chayston Wood, Christofer Aniel
