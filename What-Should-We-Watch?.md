@@ -6,4 +6,4 @@ Essentially, all of the group members open their app/ web browser and connect to
 This idea is monetizable through affiliate links to movie streaming/ rental services and movie advertising.
 
 ## Interested People
-* Jackson Howe, JT Taylor, Josh Beatty, Chayston Wood, Christian Lewis, Joseph Nelson, Bronwen May
+* Jackson Howe, JT Taylor, Josh Beatty, Chayston Wood, Christian Lewis, Joseph Nelson, Bronwen May, Justin Yu
