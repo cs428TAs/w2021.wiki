@@ -31,7 +31,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 7   | [[Library of Peers]]                     | 13
 8   | [[Phrase Fox]] | 4
 9   | [[When Is Best?]] | 8
-10  | [[Jillcube]] | 1
+10  | [[Jillcube]] | 3
 11  | [[What Should We Watch?]] | 8
 12  | [[Code With Your Voice]] | 1
 13  | [[Mobile Docker]] | 1
