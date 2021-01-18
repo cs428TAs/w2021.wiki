@@ -4,4 +4,4 @@ Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For t
 - Backend to be determined
 
 ### People Interested:
-Tyler Brown
+Tyler Brown, Jacob Ridgwell
