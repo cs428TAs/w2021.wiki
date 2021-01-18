@@ -43,7 +43,11 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 19  | [[Eat This Not That]] | 1
 20  | [[Driving Route Weather]] | 2
 21  | [[Workout Progress Tracker]] | 1
-22  | (page link) | 0
+22  | [[Sleuth]] | 1
+23  | (page link) | 0
+24  | (page link) | 0
+25  | (page link) | 0
+26  | (page link) | 0
 
 etc., etc.
 
