@@ -7,7 +7,7 @@
 3. Creating a data model for the game
 4. Develop a UI for user input and data display
 
-I have some ideas on how to solve this problem but I don't know if they will work. It is a pretty difficult problem to solve because there are a lot of dimensions to the game. 
+I have some ideas on how to solve this problem but I don't know if they will work. It is a pretty difficult problem to solve because there are a lot of dimensions to the game. With a incremental approach I believe we would find a working solution without too many problems.
 
 I think this would be a good project because it wouldn't have to be heavy on the UI but still would provide us with a chance to solve a difficult problem with computing. Also, we get to play a game and call it school.
 
