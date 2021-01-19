@@ -24,7 +24,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                 | 3
 2   | [[Clickable Commandline]]                     | 1
-3   | [[Dating Ideas - Yelp Style]]                                | 12
+3   | [[Dating Ideas - Yelp Style]]                                | 11
 4   | [[Pool of Wishes Idea Generator]]                   | 10
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
@@ -42,7 +42,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 18  | [[Trip Planner]] | 5
 19  | [[Eat This Not That]] | 1
 20  | [[Driving Route Weather]] | 2
-21  | [[Workout Progress Tracker]] | 1
+21  | [[Workout Progress Tracker]] | 2
 22  | [[Sleuth]] | 4
 23  | [[What Do You Meme? (GIFs)]] | 2
 24  | (page link) | 0
