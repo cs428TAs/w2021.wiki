@@ -26,3 +26,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Jacob Ridgwell (Me)
 * Lucas Barnes
 * Danielle Davidson
+* Cameron Brown
