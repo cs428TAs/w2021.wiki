@@ -22,4 +22,4 @@ Front End - UI
 
 
 
-People Interested: Katy Gates, Kyler Gates, Heeyeon Lee, Conner Charles, Daniel Segrera, Steven Egan, Sam Smith, Justin Yu, JT Taylor
+People Interested: Katy Gates, Kyler Gates, Heeyeon Lee, Conner Charles, Daniel Segrera, Steven Egan, Sam Smith, Justin Yu, JT Taylor, Zhi-Hao Tsai
