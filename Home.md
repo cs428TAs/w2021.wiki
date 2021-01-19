@@ -41,7 +41,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 17  | [[Text-Based Adventures]] | 1
 18  | [[Trip Planner]] | 5
 19  | [[Eat This Not That]] | 1
-20  | [[Driving Route Weather]] | 2
+20  | [[Driving Route Weather]] | 3
 21  | [[Workout Progress Tracker]] | 2
 22  | [[Sleuth]] | 4
 23  | [[What Do You Meme? (GIFs)]] | 2
