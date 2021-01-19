@@ -32,7 +32,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 8   | [[Phrase Fox]] | 4
 9   | [[When Is Best?]] | 9
 10  | [[Jillcube]] | 3
-11  | [[What Should We Watch?]] | 10
+11  | [[What Should We Watch?]] | 11
 12  | [[Code With Your Voice]] | 1
 13  | [[Mobile Docker]] | 1
 14  | [[Autonomous Machine Learning with Selenium]] | 1
