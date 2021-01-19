@@ -24,7 +24,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                 | 3
 2   | [[Clickable Commandline]]                     | 1
-3   | [[Dating Ideas - Yelp Style]]                                | 11
+3   | [[Dating Ideas - Yelp Style]]                                | 12
 4   | [[Pool of Wishes Idea Generator]]                   | 10
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
