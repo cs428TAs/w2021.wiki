@@ -37,7 +37,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 13  | [[Mobile Docker]] | 1
 14  | [[Autonomous Machine Learning with Selenium]] | 1
 15  | [[uFixIt]] | 1
-16  | [[What Should We Eat?]] | 7
+16  | [[What Should We Eat?]] | 6
 17  | [[Text-Based Adventures]] | 1
 18  | [[Trip Planner]] | 3
 19  | [[Eat This Not That]] | 1
