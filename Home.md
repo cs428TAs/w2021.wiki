@@ -44,7 +44,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 20  | [[Driving Route Weather]] | 3
 21  | [[Workout Progress Tracker]] | 2
 22  | [[Sleuth]] | 4
-23  | [[What Do You Meme? (GIFs)]] | 3
+23  | [[What Do You Meme? (GIFs)]] | 5
 24  | (page link) | 0
 25  | (page link) | 0
 26  | (page link) | 0
