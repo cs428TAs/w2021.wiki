@@ -5,4 +5,5 @@ Fortunately, you can be a part of the solution. The app uFixIt aims to put an en
 
 People interesterd: 
 - Brandon Scott
+- Conner Charles
   
