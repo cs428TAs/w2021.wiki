@@ -28,3 +28,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Madison Nelson
 * Danielle Davidson
 * Cameron Brown
+* Teran Peterson
