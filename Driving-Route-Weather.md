@@ -19,7 +19,7 @@ Driving in bad conditions can be dangerous
 * Frontend dev
 
 ### Tech stack
-* Vuejs [PWA](https://en.wikipedia.org/wiki/Progressive_web_application)
+* Flutter
 * undecided
 
 ### People Interested
