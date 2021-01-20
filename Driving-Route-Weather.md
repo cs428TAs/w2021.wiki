@@ -26,3 +26,4 @@ Driving in bad conditions can be dangerous
 * Jacob Ridgwell (Me)
 * Lucas Barnes
 * Joseph Nelson
+* Teran Peterson
