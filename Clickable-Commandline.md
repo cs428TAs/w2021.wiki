@@ -7,3 +7,4 @@ The project would attempt to implement a terminal that could act as training whe
 
 Interested People
 * Gideon Stowell
+* Teran Peterson
