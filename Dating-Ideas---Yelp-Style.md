@@ -18,6 +18,5 @@ People Interested:
 * Christian Lewis
 * Zach Richards
 * Jared Swensen
-* Joseph Gillespie
 * Brandon Scott
 * Zhi-Hao Tsai
