@@ -45,7 +45,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 21  | [[Workout Progress Tracker]] | 7
 22  | [[Sleuth]] | 8
 23  | [[What Do You Meme? (GIFs)]] | 5
-24  | (page link) | 0
+24  | [[Subscription Library]] | 1
 25  | (page link) | 0
 26  | (page link) | 0
 
