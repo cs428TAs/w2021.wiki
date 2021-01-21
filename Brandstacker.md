@@ -17,4 +17,4 @@ Opportunities:
 If this not allowed then I am happy to remove it. 
 
 People Interested:
-* Gideon Stowell, Steven Egan, Forrest Olson
+* Gideon Stowell, Steven Egan
