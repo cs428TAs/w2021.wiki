@@ -39,10 +39,10 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 15  | [[uFixIt]] | 2
 16  | [[What Should We Eat?]] | 7
 17  | [[Text-Based Adventures]] | 1
-18  | [[Trip Planner]] | 7
+18  | [[Trip Planner]] | 8
 19  | [[Eat This Not That]] | 1
 20  | [[Driving Route Weather]] | 4
-21  | [[Workout Progress Tracker]] | 6
+21  | [[Workout Progress Tracker]] | 7
 22  | [[Sleuth]] | 7
 23  | [[What Do You Meme? (GIFs)]] | 5
 24  | (page link) | 0
