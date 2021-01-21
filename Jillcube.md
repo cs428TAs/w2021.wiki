@@ -29,4 +29,4 @@ These are some ideas for the games we could make. Not all of them will be possib
 # Staff
 
 People interested:
-* Trevin Avery, Katy Gates, Kyler Gates, Teran Peterson, Taylor Nielson
+* Trevin Avery, Katy Gates, Kyler Gates, Teran Peterson, Taylor Nielson, Forrest Olson
