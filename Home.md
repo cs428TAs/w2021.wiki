@@ -30,17 +30,17 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6   | [[Covid Test Scheduler]]        | 2
 7   | [[Library of Peers]]                     | 15
 8   | [[Phrase Fox]] | 5
-9   | [[When Is Best?]] | 9
+9   | [[When Is Best?]] | 10
 10  | [[Jillcube]] | 5
 11  | [[What Should We Watch?]] | 11
 12  | [[Code With Your Voice]] | 1
 13  | [[Mobile Docker]] | 1
 14  | [[Autonomous Machine Learning with Selenium]] | 1
-15  | [[uFixIt]] | 2
+15  | [[uFixIt]] | 3
 16  | [[What Should We Eat?]] | 8
 17  | [[Text-Based Adventures]] | 1
 18  | [[Trip Planner]] | 8
-19  | [[Eat This Not That]] | 1
+19  | [[Eat This Not That]] | 2
 20  | [[Driving Route Weather]] | 4
 21  | [[Workout Progress Tracker]] | 7
 22  | [[Sleuth]] | 8
