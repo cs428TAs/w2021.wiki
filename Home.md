@@ -47,7 +47,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 23  | [[What Do You Meme? (GIFs)]] | 6
 24  | [[Subscription Library]] | 1
 25  | [[Datagrid]] | 1
-26  | (page link) | 0
+26  | [[Intramural Hybrid App]] | 2
+27  | (page link) | 0
 
 etc., etc.
 
