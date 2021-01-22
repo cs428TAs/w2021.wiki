@@ -28,7 +28,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 4   | [[Pool of Wishes Idea Generator]]                   | 10
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
-7   | [[Library of Peers]]                     | 16
+7   | [[Library of Peers]]                     | 17
 8   | [[Phrase Fox]] | 5
 9   | [[When Is Best?]] | 11
 10  | [[Jillcube]] | 5
