@@ -31,3 +31,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Teran Peterson
 * Conner Charles
 * Forrest Olson
+* Jordan Hall
