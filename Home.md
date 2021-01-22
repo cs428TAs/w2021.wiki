@@ -46,7 +46,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 22  | [[Sleuth]] | 8
 23  | [[What Do You Meme? (GIFs)]] | 6
 24  | [[Subscription Library]] | 1
-25  | (page link) | 0
+25  | [[Datagrid]] | 1
 26  | (page link) | 0
 
 etc., etc.
