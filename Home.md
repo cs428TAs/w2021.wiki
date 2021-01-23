@@ -48,6 +48,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Subscription Library]] | 1
 25  | [[Datagrid]] | 1
 26  | [[Intramural Hybrid App]] | 2
+26  | [[Secret City]] | 1
 27  | (page link) | 0
 
 etc., etc.
