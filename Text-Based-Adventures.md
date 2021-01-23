@@ -11,4 +11,5 @@ Some ideas include
 - Or something else, maybe a combination of things. Maybe a menu sort of thing that gives the user distinct options to choose from.
 
 ## People Interested
-Jared Swensen
+* Jared Swensen
+* Madeleine Andersen
