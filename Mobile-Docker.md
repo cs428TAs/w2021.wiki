@@ -4,3 +4,4 @@ Why: Docker allows us to containerize pre-configured virtual images that can be 
 
 People Interested:
  - Josh Beatty
+ - Jordan Gruenewald
