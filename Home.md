@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1   | [[Frasgird]]                 | 3
 2   | [[Clickable Commandline]]                     | 3
 3   | [[Dating Ideas - Yelp Style]]                                | 11
-4   | [[Pool of Wishes Idea Generator]]                   | 11
+4   | [[Pool of Wishes Idea Generator]]                   | 12
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
 7   | [[Library of Peers]]                     | 17
@@ -37,7 +37,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 13  | [[Mobile Docker]] | 2
 14  | [[Autonomous Machine Learning with Selenium]] | 2
 15  | [[uFixIt]] | 3
-16  | [[What Should We Eat?]] | 11
+16  | [[What Should We Eat?]] | 12
 17  | [[Text-Based Adventures]] | 2
 18  | [[Trip Planner]] | 11
 19  | [[Eat This Not That]] | 2
