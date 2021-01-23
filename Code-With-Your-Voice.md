@@ -8,3 +8,4 @@ Technical-ish Details:
 
 People Interested:
  - Josh Beatty
+ - Evan Nuss
