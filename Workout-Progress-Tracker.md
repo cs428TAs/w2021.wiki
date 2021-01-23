@@ -24,3 +24,4 @@ Taylor Nielson
 Christofer Aniel
 Parker Murray
 Forrest Olson
+Israel Lopez
