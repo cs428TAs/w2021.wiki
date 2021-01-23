@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Autonomous Machine Learning with Selenium]] | 1
 15  | [[uFixIt]] | 3
 16  | [[What Should We Eat?]] | 9
-17  | [[Text-Based Adventures]] | 1
+17  | [[Text-Based Adventures]] | 2
 18  | [[Trip Planner]] | 9
 19  | [[Eat This Not That]] | 2
 20  | [[Driving Route Weather]] | 4
