@@ -43,7 +43,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 19  | [[Eat This Not That]] | 2
 20  | [[Driving Route Weather]] | 4
 21  | [[Workout Progress Tracker]] | 7
-22  | [[Sleuth]] | 8
+22  | [[Sleuth]] | 9
 23  | [[What Do You Meme? (GIFs)]] | 8
 24  | [[Subscription Library]] | 1
 25  | [[Datagrid]] | 1
