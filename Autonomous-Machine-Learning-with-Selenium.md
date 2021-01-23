@@ -4,3 +4,4 @@ The idea is that after the ML model is trained (semi-supervised or unsupervised)
 
 People Interested:
  - Josh Beatty
+ - Evan Nuss
