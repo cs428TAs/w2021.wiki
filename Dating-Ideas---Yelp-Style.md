@@ -20,3 +20,4 @@ People Interested:
 * Jared Swensen
 * Brandon Scott
 * Zhi-Hao Tsai
+* Evan Nuss
