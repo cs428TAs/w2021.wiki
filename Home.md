@@ -32,12 +32,12 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 8   | [[Phrase Fox]] | 6
 9   | [[When Is Best?]] | 11
 10  | [[Jillcube]] | 7
-11  | [[What Should We Watch?]] | 11
+11  | [[What Should We Watch?]] | 12
 12  | [[Code With Your Voice]] | 1
 13  | [[Mobile Docker]] | 1
 14  | [[Autonomous Machine Learning with Selenium]] | 1
 15  | [[uFixIt]] | 3
-16  | [[What Should We Eat?]] | 9
+16  | [[What Should We Eat?]] | 10
 17  | [[Text-Based Adventures]] | 2
 18  | [[Trip Planner]] | 9
 19  | [[Eat This Not That]] | 2
