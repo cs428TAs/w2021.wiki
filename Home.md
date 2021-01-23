@@ -35,7 +35,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 11  | [[What Should We Watch?]] | 13
 12  | [[Code With Your Voice]] | 2
 13  | [[Mobile Docker]] | 2
-14  | [[Autonomous Machine Learning with Selenium]] | 1
+14  | [[Autonomous Machine Learning with Selenium]] | 2
 15  | [[uFixIt]] | 3
 16  | [[What Should We Eat?]] | 10
 17  | [[Text-Based Adventures]] | 2
