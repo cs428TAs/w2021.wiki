@@ -15,5 +15,5 @@ Secret City shows discoveries on a map, with optional descriptions and photos. N
 * Javascript/HTML/CSS
 
 <b>Team Members:</b>
-* Madeleine Andersen
+* Madeleine Andersen, Tyler Duncan
 
