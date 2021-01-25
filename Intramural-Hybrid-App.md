@@ -3,3 +3,4 @@ Ever done an intramural sport here at BYU? The sports are fun, the trying to rem
 Interested People
 * Zac Jarman
 * Morgan Hunter
+* Gideon Stowell
