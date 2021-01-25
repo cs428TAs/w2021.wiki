@@ -15,3 +15,4 @@ Nothing in this project proposal is set in stone.  I'm open to ideas on the name
 
 ## People Interested
 Joseph Gillespie (Author)
+Matthew Cheney
