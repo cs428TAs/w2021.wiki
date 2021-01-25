@@ -3,4 +3,4 @@ Work on the user interface for a proposed science fiction computer game (Frasgir
 http://frasgird.com/
 
 ## People Interested
-- Jared Swensen, Danielle Davidson
+- Jared Swensen, Danielle Davidson, Christopher Stevens
