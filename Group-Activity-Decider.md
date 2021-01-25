@@ -19,4 +19,4 @@ Front End - UI
 
 
 
-People Interested: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones
+People Interested: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Christofer Aniel
