@@ -48,7 +48,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Subscription Library]] | 2
 25  | [[Datagrid]] | 1
 26  | [[Intramural Hybrid App]] | 3
-27  | [[Secret City]] | 1
+27  | [[Secret City]] | 2
 28  | [[Group Activity Decider]] | 6
 29  | [[Roblox Game]] | 2
 30  | (page link) | 0
