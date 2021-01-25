@@ -29,7 +29,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 2
 7   | [[Library of Peers]]                     | 17
-8   | [[Phrase Fox]] | 6
+8   | [[Phrase Fox]] | 7
 9   | [[When Is Best?]] | 11
 10  | [[Jillcube]] | 7
 11  | [[What Should We Watch?]] | 14
