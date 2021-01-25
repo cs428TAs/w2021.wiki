@@ -22,7 +22,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                 | 4
+1   | [[Frasgird]]                 | 3
 2   | [[Clickable Commandline]]                     | 5
 3   | [[Dating Ideas - Yelp Style]]                                | 11
 4   | [[Pool of Wishes Idea Generator]]                   | 13
@@ -41,7 +41,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 17  | [[Text-Based Adventures]] | 2
 18  | [[Trip Planner]] | 11
 19  | [[Eat This Not That]] | 2
-20  | [[Driving Route Weather]] | 7
+20  | [[Driving Route Weather]] | 8
 21  | [[Workout Progress Tracker]] | 9
 22  | [[Sleuth]] | 9
 23  | [[What Do You Meme? (GIFs)]] | 11
