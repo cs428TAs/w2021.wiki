@@ -19,4 +19,4 @@ Front End - UI
 
 
 
-People Interested: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Christofer Aniel, Taylor Dall
+Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Christofer Aniel, Taylor Dall
