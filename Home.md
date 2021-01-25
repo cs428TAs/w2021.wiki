@@ -30,7 +30,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6   | [[Covid Test Scheduler]]        | 3
 7   | [[Library of Peers]]                     | 19
 8   | [[Phrase Fox]] | 7
-9   | [[When Is Best?]] | 11
+9   | [[When Is Best?]] | 12
 10  | [[Jillcube]] | 11
 11  | [[What Should We Watch?]] | 14
 12  | [[Code With Your Voice]] | 2
