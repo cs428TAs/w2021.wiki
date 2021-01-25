@@ -44,7 +44,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 20  | [[Driving Route Weather]] | 6
 21  | [[Workout Progress Tracker]] | 9
 22  | [[Sleuth]] | 9
-23  | [[What Do You Meme? (GIFs)]] | 10
+23  | [[What Do You Meme? (GIFs)]] | 11
 24  | [[Subscription Library]] | 1
 25  | [[Datagrid]] | 1
 26  | [[Intramural Hybrid App]] | 2
