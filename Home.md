@@ -49,7 +49,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 25  | [[Datagrid]] | 1
 26  | [[Intramural Hybrid App]] | 2
 27  | [[Secret City]] | 1
-28  | [[Group Activity Decider]] | 5
+28  | [[Group Activity Decider]] | 6
 29  | [[Roblox Game]] | 2
 30  | (page link) | 0
 
