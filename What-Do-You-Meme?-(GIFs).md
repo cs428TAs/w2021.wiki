@@ -4,4 +4,4 @@ Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For t
 - Backend to be determined
 
 ### People Interested:
-Tyler Brown, Jacob Ridgwell, Tyler Duncan, Zack Battenfield, Spencer Meredith, Jackson Howe, Zac Jarman, Morgan Hunter, Evan Nuss, Jon Meilstrup
+Tyler Brown, Jacob Ridgwell, Tyler Duncan, Zack Battenfield, Spencer Meredith, Jackson Howe, Zac Jarman, Morgan Hunter, Evan Nuss, Jon Meilstrup, Christopher Stevens
