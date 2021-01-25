@@ -26,7 +26,9 @@ These are some ideas for the games we could make. Not all of them will be possib
 * Catchphrase - The classic game of trying to get your teammates to say a word or phrase, but you can't say what it is.
 * Enigma - Something based on cryptography.
 
-# Staff
-
-People interested:
-* Trevin Avery, Teran Peterson, Taylor Nielson, Sam Johnson, Dave Nuttall
+# Team Members
+* Trevin Avery
+* Teran Peterson
+* Taylor Nielson
+* Sam Johnson
+* Dave Nuttall
