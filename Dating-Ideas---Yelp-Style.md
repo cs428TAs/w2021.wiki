@@ -21,3 +21,4 @@ People Interested:
 * Brandon Scott
 * Zhi-Hao Tsai
 * Evan Nuss
+* Dave Nuttall
