@@ -14,5 +14,4 @@ These features could be included at the start of the project or added in after t
 Nothing in this project proposal is set in stone.  I'm open to ideas on the name, functionality or implementation of this project! 
 
 ## People Interested
-Joseph Gillespie (Author)
-Matthew Cheney
+Joseph Gillespie (Author); Matthew Cheney
