@@ -45,7 +45,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 21  | [[Workout Progress Tracker]] | 9
 22  | [[Sleuth]] | 10
 23  | [[What Do You Meme? (GIFs)]] | 11
-24  | [[Subscription Library]] | 1
+24  | [[Subscription Library]] | 2
 25  | [[Datagrid]] | 1
 26  | [[Intramural Hybrid App]] | 3
 27  | [[Secret City]] | 1
