@@ -12,4 +12,4 @@ I have some ideas on how to solve this problem but I don't know if they will wor
 I think this would be a good project because it wouldn't have to be heavy on the UI but still would provide us with a chance to solve a difficult problem with computing. Also, we get to play a game and call it school.
 
 People Interested:
-* Gideon Stowell, Katy Gates, Kyler Gates, Danielle Davidson, Zach Richards, Teran Peterson, Christofer Aniel, Forrest Olson, Jordan Gruenewald, Dave Nuttall
+* Gideon Stowell, Kyler Gates, Danielle Davidson, Zach Richards, Teran Peterson, Christofer Aniel, Forrest Olson, Jordan Gruenewald, Dave Nuttall
