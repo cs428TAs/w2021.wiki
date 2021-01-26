@@ -9,16 +9,14 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 We would still need to figure out first how to get our data so the app is usable without any user contributions. Other suggestions or thoughts would be great!
 
-People Interested:
+Ideas:
+Use the Google Maps API to load initial data of places
+Java and Spring as the backend?
+
+
+Project Team:
 * Sam Meng
 * Justin Yu
-* Trevin Avery
-* Jackson Howe
-* Chayston Wood
-* Christian Lewis
 * Zach Richards
-* Jared Swensen
 * Brandon Scott
 * Zhi-Hao Tsai
-* Evan Nuss
-* Dave Nuttall
