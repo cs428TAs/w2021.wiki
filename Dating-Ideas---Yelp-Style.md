@@ -1,3 +1,5 @@
+## Introduction
+
 Have you ever wish there was a service that aggregates data of dating locations/ideas, with that specific purpose?
 
 That is an idea we can try to make happen. 
@@ -7,16 +9,16 @@ We have apps like Yelp that handle our restaurant cravings, now let us create on
 
 This app should be able to filter locations/ideas based on one's dating needs, whether it's a first date or a dating night for couples, whether it's a chill date or a romantic one, or whether it's private or great for group dates. The great thing this app could provide though is a platform for reviews specific to how a location can fulfill our dating needs!
 
-We would still need to figure out first how to get our data so the app is usable without any user contributions. Other suggestions or thoughts would be great!
+## Project Team
 
-Ideas:
-* Use the Google Maps API to load initial data of places.
-* Java and Spring as the backend?
-
-
-Project Team:
 * Sam Meng
 * Justin Yu
 * Zach Richards
 * Brandon Scott
 * Zhi-Hao Tsai
+
+## Project Requirements
+
+Ideas:
+* Use the Google Maps API to load initial data of places.
+* Java and Spring as the backend?
