@@ -24,13 +24,8 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 
 ### People Interested
 * Jacob Ridgwell (Me)
-* Lucas Barnes
-* Madison Nelson
 * Danielle Davidson
 * Cameron Brown
-* Teran Peterson
 * Conner Charles
 * Forrest Olson
-* Jordan Hall
-* Israel Lopez
-* Evan Nuss
+* Chad Beardall
