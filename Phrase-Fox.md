@@ -33,4 +33,4 @@ If time allows, we'll then move on to making Phrase Fox into a crowd-sourced lan
 
 ## Join Us!
 
-People interested: Matthew Cheney, Josh Beatty, Sam Meng, Joseph Gillespie, Jacob Nicholls, Jordan Hall, Christopher Stevens, Heeyeon Lee, Kathryn Gates
+Team: Josh Beatty, Kathryn Gates, Kyler Gates, Joseph Gillespie, Heeyeon Lee, Jacob Nicholls
