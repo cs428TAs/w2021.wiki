@@ -3,5 +3,5 @@ Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For t
 - SwiftUI for iOS Client
 - Backend to be determined
 
-### People Interested:
+### Team Members:
 Tyler Brown, Tyler Duncan, Zack Battenfield, Spencer Meredith, Jackson Howe, Gideon Stowell
