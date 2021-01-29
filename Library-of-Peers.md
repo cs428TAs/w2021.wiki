@@ -1,6 +1,10 @@
 # Library of Peers
 Name subject to change. Feel free to suggest better ideas.
 
+Potential Names:
+
+Bookshelf
+
 ## The Problem
 
 Johnny owns a lot of books, movies, and games.
