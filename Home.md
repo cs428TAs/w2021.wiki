@@ -39,18 +39,17 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 16  | [[What Should We Eat?]] | 12
 17  | [[Text-Based Adventures]] | 2
 18  | [[Trip Planner]] | 11
-19  | [[Eat This Not That]] | 2
-20  | [[Driving Route Weather]] | 9
-21  | [[Workout Progress Tracker]] | 9
-22  | [[Sleuth]] | 10
-23  | [[What Do You Meme? (GIFs)]] | 11
-24  | [[Subscription Library]] | 2
-25  | [[Datagrid]] | 1
-26  | [[Intramural Hybrid App]] | 3
-27  | [[Secret City]] | 2
-28  | [[Group Activity Decider]] | 6
-29  | [[Roblox Game]] | 2
-30  | (page link) | 0
+19  | [[Driving Route Weather]] | 9
+20  | [[Workout Progress Tracker]] | 9
+21  | [[Sleuth]] | 10
+22  | [[What Do You Meme? (GIFs)]] | 11
+23  | [[Subscription Library]] | 2
+24  | [[Datagrid]] | 1
+25  | [[Intramural Hybrid App]] | 3
+26  | [[Secret City]] | 2
+27  | [[Group Activity Decider]] | 6
+28  | [[Roblox Game]] | 2
+39  | (page link) | 0
 
 etc., etc.
 
