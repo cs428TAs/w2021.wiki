@@ -23,19 +23,11 @@ Library of Peers crowd-sources media ownership among friends and family. It is a
 
 Media Types: Books, Movies, Board Games, Misc, add your own as well
 
-For the other category:
+For the other category: Pick from list of less-common items
 
-Pick from list of less-common items
+When you want to borrow an item: Id card w/ contact info
 
-When you want to borrow an item:
-
-Id card w/ contact info
-
-Which items can be borrowed:
-
-Private/Public - who can see the items
-
-Borrowable - can be borrowed or not
+Which items can be borrowed: Private/Public - who can see the items; Borrowable - can be borrowed or not
 
 ## The Stack
 
@@ -63,8 +55,7 @@ Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more fea
 
 If we have time, we'll add this functionality:
 * Notifications of incomplete series of books or movies you own
-* Recommendations of items similar to yours
-* ^ Maybe inspired by Netflix's algorithm
+* Recommendations of items similar to yours (take inspiration from Netflix's algorithm)
 * Ability to search all of friends' catalogs for a specific item
 * Track to whom you've lent a given item
 * Push notifications reminding you to return borrowed items
