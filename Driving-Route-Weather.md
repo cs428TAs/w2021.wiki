@@ -23,12 +23,10 @@ Driving in bad conditions can be dangerous
 * undecided
 
 ### People Interested
-* Jacob Ridgwell (Me)
-* Lucas Barnes
-* Joseph Nelson
-* Teran Peterson
-* Evan Nuss
 * Ryan Graves
-* Christopher Stevens
-* Dave Nuttall
 * Brenan Mayhew
+* Joseph Nelson
+* Evan Nuss
+* Christopher Stevens
+* Jared Swensen
+* Madeleine Andersen
