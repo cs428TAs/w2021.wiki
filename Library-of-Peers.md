@@ -39,7 +39,7 @@ Java w/ API Gateway and Lambdas through AWS.
 
 ### Database
 
-MySQL through BYU (MySQL would be free for development - I already have access to it)
+MySQL through BYU
 
 ### Front End
 
