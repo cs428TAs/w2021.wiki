@@ -22,7 +22,7 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Vuejs
 * undecided
 
-### People Interested
+### Official Team
 * Jacob Ridgwell (Me)
 * Danielle Davidson
 * Cameron Brown
