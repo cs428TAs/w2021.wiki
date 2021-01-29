@@ -16,13 +16,9 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Get a buff celebrity to endorse the app
 
 
-### People Interested:
-Jordan Gruenewald
-Madison Nelson
-Conner Charles
-Taylor Nielson
-Christofer Aniel
-Parker Murray
-Forrest Olson
-Israel Lopez
-Tyler Brown
+### Team Members:
+Jordan Gruenewald,
+Israel Lopez,
+Bronwen May,
+Parker Murray,
+Derek weber
