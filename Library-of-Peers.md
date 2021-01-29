@@ -1,7 +1,7 @@
 # Library of Peers
 Name subject to change. Feel free to suggest better ideas.
 
-Potential Names:
+### Potential Names
 
 Bookshelf
 
