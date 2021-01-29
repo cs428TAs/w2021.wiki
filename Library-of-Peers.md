@@ -3,7 +3,7 @@ Name subject to change. Feel free to suggest better ideas.
 
 ### Potential Names
 
-Bookshelf
+* Bookshelf
 
 ## The Problem
 
