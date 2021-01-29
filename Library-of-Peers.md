@@ -43,11 +43,11 @@ Below is the current plan, subject to change based on group members' expertise.
 
 ### Back End
 
-Java w/ API Gateway and Lambdas through AWS. We could also consider Node.JS hosted somewhere else.
+Java w/ API Gateway and Lambdas through AWS.
 
 ### Database
 
-Postgres through AWS or MySQL through BYU (MySQL would be free for development - I already have access to it)
+MySQL through BYU (MySQL would be free for development - I already have access to it)
 
 ### Front End
 
@@ -57,20 +57,25 @@ We'll start with stage 1 and see how far we make it before the semester ends.
 * Stage 2: Website (likely w/ React or Angular)
 * Stage 3: iOS
 
+Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more features
+
 ## Other Cool Functionality
 
 If we have time, we'll add this functionality:
 * Notifications of incomplete series of books or movies you own
 * Recommendations of items similar to yours
+* ^ Maybe inspired by Netflix's algorithm
 * Ability to search all of friends' catalogs for a specific item
 * Track to whom you've lent a given item
 * Push notifications reminding you to return borrowed items
 * Automatic barcode scanner for adding items to your catalog
 * In-app messaging system
+* Auto-fill info when adding books
+* Auto-grab book/movie covers, icons, etc.
+* Filter catalog by genre
 
-## Join Us!
+## Team Members
 
-Team Members:
 * Matthew Cheney
 * Chayston Wood
 * Christian Lewis
