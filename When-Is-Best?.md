@@ -36,3 +36,6 @@ We will use Node.js for the backend server, and Vue.js or React.js for the front
 * Joshua Broekhuijsen
 * JT Taylor
 * Steven Egan
+* Madison Nelson
+* Ryan Leach
+* Morgan Hunter
