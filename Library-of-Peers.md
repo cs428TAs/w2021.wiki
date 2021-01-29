@@ -21,6 +21,22 @@ Johnny needs to download Library of Peers!
 
 Library of Peers crowd-sources media ownership among friends and family. It is a mobile app for tracking which books, movies, music, and games you and your friends own. You download the app and build your own digital catalog, just like at a library. Then, you can reference this catalog when out shopping to prevent redundant impulse buys. You can also connect to friends' accounts to see what they own. That way, you can consult their lists to borrow books, movies, and games, as well as avoid buying them something they already have.
 
+Media Types: Books, Movies, Board Games, Misc, add your own as well
+
+For the other category:
+
+Pick from list of less-common items
+
+When you want to borrow an item:
+
+Id card w/ contact info
+
+Which items can be borrowed:
+
+Private/Public - who can see the items
+
+Borrowable - can be borrowed or not
+
 ## The Stack
 
 Below is the current plan, subject to change based on group members' expertise.
@@ -50,6 +66,7 @@ If we have time, we'll add this functionality:
 * Track to whom you've lent a given item
 * Push notifications reminding you to return borrowed items
 * Automatic barcode scanner for adding items to your catalog
+* In-app messaging system
 
 ## Join Us!
 
