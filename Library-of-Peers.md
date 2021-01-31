@@ -4,6 +4,7 @@ Name subject to change. Feel free to suggest better ideas.
 ### Potential Names
 
 * Bookshelf
+* ShelfShare or ShareShelf
 * iHave
 
 ## The Problem
