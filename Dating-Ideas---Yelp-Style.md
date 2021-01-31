@@ -19,6 +19,30 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 ## Project Requirements
 
-Ideas:
-* Use the Google Maps API to load initial data of places.
-* Java and Spring as the backend?
+### Back-End
+
+#### API Priorities
+1. Login (User information)
+2. Storage of Ratings and Ideas
+3. Access to location information via Google Maps API
+4. Filtering (storing of tags)
+
+#### Technologies
+* Spring Boot and Java for Backend (Access Database and Accept API calls)
+* Call Google Maps API for location data
+* Database: Firebase from Google
+* App Engine from Google
+
+### Front-End
+
+#### Technologies
+* React-Native, possibly with Expo tools
+* Focus on Mobile Apps
+
+#### Functionality Priority
+1) Login Page
+2) Map and Search
+4) Rating System, leaving reviews
+3) Add new Date Idea Interface
+6) Filters based on Interests
+5) Profile Page
