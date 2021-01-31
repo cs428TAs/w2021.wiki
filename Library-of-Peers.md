@@ -5,6 +5,7 @@ Name subject to change. Feel free to suggest better ideas.
 
 * Bookshelf
 * ShelfShare or ShareShelf
+* Alexandria
 * iHave
 
 ## The Problem
