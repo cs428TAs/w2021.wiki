@@ -22,7 +22,7 @@ Driving in bad conditions can be dangerous
 * Flutter
 * undecided
 
-### People Interested
+### Team Members
 * Ryan Graves
 * Brenan Mayhew
 * Joseph Nelson
