@@ -17,8 +17,8 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 
 ### Team Members:
-Jordan Gruenewald,
-Israel Lopez,
-Bronwen May,
-Parker Murray,
-Derek weber
+* Jordan Gruenewald
+* Israel Lopez
+* Bronwen May
+* Parker Murray
+* Derek weber
