@@ -31,6 +31,12 @@ If time allows, we'll then move on to making Phrase Fox into a crowd-sourced lan
 * Phrases can be marked and searched by difficulty (beginner -> expert)
 * Full-on gamify it, like Duolingo, and take over the mobile language app world!
 
-## Join Us!
+## Team Members!
 
-Team: Josh Beatty, Kathryn Gates, Kyler Gates, Joseph Gillespie, Heeyeon Lee, Jacob Nicholls
+Team: 
+* Josh Beatty 
+* Kathryn Gates
+* Kyler Gates 
+* Joseph Gillespie
+* Heeyeon Lee
+* Jacob Nicholls
