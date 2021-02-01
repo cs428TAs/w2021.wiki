@@ -4,4 +4,9 @@ Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For t
 - Backend to be determined
 
 ### Team Members:
-Tyler Brown, Tyler Duncan, Zack Battenfield, Spencer Meredith, Jackson Howe, Gideon Stowell
+* Tyler Brown
+* Tyler Duncan
+* Zack Battenfield
+* Spencer Meredith
+* Jackson Howe
+* Gideon Stowell
