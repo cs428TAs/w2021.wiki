@@ -10,3 +10,16 @@ Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For t
 * Spencer Meredith
 * Jackson Howe
 * Gideon Stowell
+
+
+### Market Research
+I talked to a handful of people about how they would expect to play What do you meme? with GIFs. Most first suggested that a particular caption would be provided to the group and then they could send in a GIF to match the provided caption. They also noticed that this method is the opposite of how What do you meme? works. They concluded that being able to send in captions and GIFs would both be desirable game modes. Also, of note is being able to look up a GIF vs being provided a fixed "hand" of 5-7 to choose from. 
+
+Features they want:
+* Central "host" screen (similar to Jackbox) that allows everyone to see the caption and GIFs
+* Being able to discard GIFs or captions they don't want
+* Uses the GIPHY keyboard for looking up "custom" GIFs
+* Automatic modes - captions or GIFs are provided w/o users looking for them
+
+
+
