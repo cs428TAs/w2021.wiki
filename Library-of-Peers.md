@@ -7,6 +7,7 @@ Name subject to change. Feel free to suggest better ideas.
 * ShelfShare or ShareShelf
 * Alexandria
 * iHave
+* Collectors Catalog/Files/Register/Store
 
 ## The Problem
 
