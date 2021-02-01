@@ -31,7 +31,7 @@ We will use Node.js for the backend server, and Vue.js or React.js for the front
 
 # The Team
 
-* Lucus Barnes
+* Lucas Barnes
 * Daniel Segrera
 * Joshua Broekhuijsen
 * JT Taylor
