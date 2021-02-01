@@ -27,10 +27,10 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 3   | [[Dating Ideas - Yelp Style]]                                | 5
 5   | [[Brandstacker]]                  | 2
 6   | [[Covid Test Scheduler]]        | 3
-7   | [[Library of Peers]]                     | 19
+7   | [[Library of Peers]]                     | 6
 8   | [[Phrase Fox]] | 6
-9   | [[When Is Best?]] | 12
-10  | [[Jillcube]] | 11
+9   | [[When Is Best?]] | 9
+10  | [[Jillcube]] | 5
 11  | [[What Should We Watch?]] | 14
 12  | [[Code With Your Voice]] | 2
 13  | [[Mobile Docker]] | 2
@@ -38,11 +38,11 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 15  | [[uFixIt]] | 3
 16  | [[What Should We Eat?]] | 12
 17  | [[Text-Based Adventures]] | 2
-18  | [[Trip Planner]] | 11
-19  | [[Driving Route Weather]] | 9
+18  | [[Trip Planner]] | 6
+19  | [[Driving Route Weather]] | 7
 20  | [[Workout Progress Tracker]] | 5
 21  | [[Sleuth]] | 10
-22  | [[What Do You Meme? (GIFs)]] | 11
+22  | [[What Do You Meme? (GIFs)]] | 6
 23  | [[Subscription Library]] | 2
 24  | [[Datagrid]] | 1
 25  | [[Intramural Hybrid App]] | 3
