@@ -33,7 +33,6 @@ If time allows, we'll then move on to making Phrase Fox into a crowd-sourced lan
 
 ## Team Members!
 
-Team: 
 * Josh Beatty 
 * Kathryn Gates
 * Kyler Gates 
