@@ -22,35 +22,16 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                 | 3
-2   | [[Clickable Commandline]]                     | 5
-3   | [[Dating Ideas - Yelp Style]]                                | 5
-5   | [[Brandstacker]]                  | 2
-6   | [[Covid Test Scheduler]]        | 3
-7   | [[Library of Peers]]                     | 6
-8   | [[Phrase Fox]] | 6
-9   | [[When Is Best?]] | 9
-10  | [[Jillcube]] | 5
-11  | [[What Should We Watch?]] | 14
-12  | [[Code With Your Voice]] | 2
-13  | [[Mobile Docker]] | 2
-14  | [[Autonomous Machine Learning with Selenium]] | 2
-15  | [[uFixIt]] | 3
-16  | [[What Should We Eat?]] | 12
-17  | [[Text-Based Adventures]] | 2
-18  | [[Trip Planner]] | 6
-19  | [[Driving Route Weather]] | 7
-20  | [[Workout Progress Tracker]] | 5
-21  | [[Sleuth]] | 10
-22  | [[What Do You Meme? (GIFs)]] | 6
-23  | [[Subscription Library]] | 2
-24  | [[Datagrid]] | 1
-25  | [[Intramural Hybrid App]] | 3
-26  | [[Secret City]] | 2
-27  | [[Group Activity Decider]] | 6
-28  | [[Roblox Game]] | 2
-39  | (page link) | 0
+1   | [[Dating Ideas - Yelp Style]]                                | 5
+2   | [[Library of Peers]]                     | 6
+3   | [[Phrase Fox]] | 6
+4   | [[When Is Best?]] | 9
+5  | [[Jillcube]] | 5
+6  | [[Trip Planner]] | 6
+7  | [[Driving Route Weather]] | 7
+8  | [[Workout Progress Tracker]] | 5
+9  | [[What Do You Meme? (GIFs)]] | 6
+10  | [[Group Activity Decider]] | 6
 
-etc., etc.
 
 
