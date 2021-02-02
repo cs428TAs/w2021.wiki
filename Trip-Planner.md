@@ -7,10 +7,19 @@ Trip Planner (name tbd) fills a surprising gap in the trip planning market. Trip
 ### The Why
 The vast majority of vacationers don't want to plan their trip hour by hour, but they want at least some kind of idea or place to jot down their ideas for what to do, where to go, and when do it, but not be bogged down by the overly complex and strict nature of other trip planners
 
+### Features
+* Idea page
+ * Like Trello, specifically for planning
+* Planning/calendar page
+ * Will have columns from idea page as horizontal list at the top
+ * Drag and drop cards from columns onto calendar
+ * No set times, can be optional on card
+ * Scale in and out calendar view (day, week, month)
+
 ### Dev timeline
 * Brainstorm features/functionality
 * Super basic, initial paper design mockups
-* User-needs research and analysis
+* User-needs research and feature validation
 * Second round of paper mockups
 * Wireframe
 * Backend dev can probably start around here focusing on guaranteed functionality
