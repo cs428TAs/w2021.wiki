@@ -31,13 +31,23 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Vuejs
 * undecided
 
-### Official Team
-* Jacob Ridgwell (Me)
-* Danielle Davidson
-* Cameron Brown
-* Conner Charles
-* Forrest Olson
-* Chad Beardall
+### Official Team, Roles and Responsibilities
+
+#### Conner Charles - Project Manager
+
+#### Jacob Ridgwell - Chief Architect
+* Responsible for creating coherent design and ensure unified vision
+* Code review and final word on design decisions
+* Contribute to frontend development
+* Communicate directly with each team and with the PM
+
+#### Danielle Davidson - Frontend Developer
+
+#### Cameron Brown - Frontend Developer
+
+#### Forrest Olson - Backend Developer
+
+#### Chad Beardall - Backend Developer
 
 ### Status Reports
 
