@@ -42,4 +42,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 ### Status Reports
 
 ### Deliverables
-1. <a href="https://drive.google.com/file/d/19liff-GXrTjs0FitVU7yV8-wJkxeEHkI/view?usp=sharing" target="_blank">Org Chart</a>
+1. [Org Chart](https://drive.google.com/file/d/19liff-GXrTjs0FitVU7yV8-wJkxeEHkI/view?usp=sharing)
