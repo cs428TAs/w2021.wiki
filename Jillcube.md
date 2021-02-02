@@ -8,13 +8,11 @@ Jillcube (name subject to change) is a simple implementation of this same patter
 
 Backend will be built in Node.js, using the builtin websocket library for communicating with the phones. One motivating factor for this is the potential of making a standalone app with Electron.
 
-Frontend will probably be in Vue.js or React.js. If we decide to make the games in Unity, we may experiment with Unity web exports instead.
+Frontend will be in Vue.js. If we decide to make the games in Unity, we may experiment with Unity web exports instead.
 
 # Games
 
-These are some ideas for the games we could make. Not all of them will be possible during this semester, but we would choose at least one and get it working.
-
-* Werewolf - The classic game, except every gets clues about people so they can actually narrow it down.
+* [Werewolf Rules](https://playwerewolf.co/pages/rules) - The classic game, except every gets clues about people so they can actually narrow it down.
 * Clue - Basically the board game without the board.
 * If..Then - Everyone writes a "What if?" questions, then it is randomly given to someone else to answer. Then the question and answer pairs are shuffled and everyone reads one. The results can be hilarious.
 * Taskmaster - Based on the hilarious UK TV series [Taskmaster](https://www.youtube.com/channel/UCT5C7yaO3RVuOgwP8JVAujQ), every round someone is assigned as the Taskmaster and chooses a random task for everyone else to complete. The Taskmaster then gives everyone points based on their performance.
@@ -32,3 +30,7 @@ These are some ideas for the games we could make. Not all of them will be possib
 * Taylor Nielson
 * Sam Johnson
 * Dave Nuttall
+
+# Deliverables
+1. [Jillcube Wiki](https://github.com/cs428TAs/w2021/wiki/Jillcube)
+2. [Org Chart](https://drive.google.com/file/d/17XBQDGPoZ8UMaGfG_9jTbg8kxYfNNQjL/view?usp=sharing)
