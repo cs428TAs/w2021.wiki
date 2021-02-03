@@ -71,6 +71,8 @@ If we have time, we'll add this functionality:
 
 ## Deliverables
 
+1. [Team Organization](https://cheneycreations.com/cs428/TeamOrganizationChart.png)
+
 ## Roles
 
 ### Leadership
