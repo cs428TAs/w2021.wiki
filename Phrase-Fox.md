@@ -16,26 +16,53 @@ The flashcards each have 3 sides:
 
 By giving yourself a spectrum of hints, you allow your mind to fill in as many gaps as it can before just giving yourself the answer.
 
-## Tech Stack
+## Source Code
 
-Front-end in Android/Java, "back-end" on the phone in Java, database in SQLite or similar. If we make it far enough for a central server and database, we'll look into Java, AWS, and Postgres, MySQL, or DynamoDB (see next section).
+The source code for PhraseFox can be found at the following [GitHub Page](https://github.com/PhraseFox)
 
-## Future Features
+## Project Documents
 
-In the first version of Phrase Fox, the user will enter their phrases manually, and the two levels of hints will be generated automatically. The phrases will be stored on the user's phone.
+* [Org Chart](https://drive.google.com/file/d/1x0CnppKYvkJAc6EHyof2Z82_miw35EVT/view?usp=sharing)
+* Project Requirements
+* PERT Chart & Gantt Chart
+* Architecture & Design Documents
+* Test/SQA Documents
+* Code Review
 
-If time allows, we'll then move on to making Phrase Fox into a crowd-sourced language learning platform:
+## Status Reports
 
-* Phrases will be stored in a central database
-* Users can automatically import other users' phrases
-* Phrases can be marked and searched by difficulty (beginner -> expert)
-* Full-on gamify it, like Duolingo, and take over the mobile language app world!
+1. [Feb 6th](https://drive.google.com/file/d/1ZWXsVOC3jxSPb6ksZt3OoPyXlxRGYcvH/view?usp=sharing)
+2. Feb 13th
+3. Feb 20th
+4. Feb 27th
+5. March 6th
+6. March 13th
+7. March 20th
+8. March 27th
+9. April 3rd
+10. April 10th
 
-## Team Members!
+## Roles and Responsibilities
 
-* Josh Beatty 
-* Kathryn Gates
-* Kyler Gates 
-* Joseph Gillespie
-* Heeyeon Lee
-* Jacob Nicholls
+**Chief Architect - Kyler Gates**
+* List of responsibilities here
+
+**UI/UX Designer & Front-End Engineer - Heeyeon Lee**
+* List of responsibilities here
+
+**Front-End Engineer - Jacob Nicholls**
+* List of responsibilities here
+
+**QA & Back-End Engineer - Joseph Gillespie**
+* List of responsibilities here
+
+**Backend-Engineer - Katy Gates**
+* List of responsibilities here
+
+**Project Manager - Josh Beatty**
+* Establishing team milestones and deadlines
+* Report weekly progress
+* Manage the Agile SDLC via the project Kanban board
+* Ensure team communication and coordination
+* Publish weekly meeting notes in the shared drive
+* Assist where needed
