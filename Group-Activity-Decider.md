@@ -23,7 +23,7 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 
 
 ## Deliverables
-1. ![Org Chart](https://github.com/SlowCuber17/groupactivitydecider/blob/main/GroupActivityDesiderOrgChart.pdf)
+1. ![Org Chart](file:///C:/Users/Adam%20Johnson/Documents/BYUWinter2021/CS428/groupactivitydecider/GroupActivityDesiderOrgChart.pdf)
 
 
 ### Nathan Constantino - Project Manager
