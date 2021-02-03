@@ -20,3 +20,33 @@ Front End - UI
 
 
 Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Christofer Aniel, Taylor Dall
+
+
+## Deliverables
+1. [Org Chart](file:///C:/Users/Adam%20Johnson/Documents/BYUWinter2021/CS428/GroupActivityDesiderOrgChart.pdf)
+
+
+
+### Nathan Constantino - Project Manager
+- responsible for submitting time cards
+- oversees project progress
+- meets with front end and back end developers and offers help when needed
+- coordinates with Chief Architect
+
+### Taylor Dall - Chief Architect
+- oversees project structure and growth
+- responsible for application design
+- meets with front end and back end developers and offers help when needed
+- coordinates with Project Manager
+
+### Evan Jones, Adam Johnson - Front End Developer
+- responsible for UI
+- responsible for implementing the model
+- responsible for all front end app development
+
+### Jon Meilstrup, Christofer Aniel - Back End Developer
+- responsible for DB management
+- responsible for API connections
+- responsible for server management
+- responsible for all back end development
+ 
