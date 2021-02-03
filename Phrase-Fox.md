@@ -54,7 +54,10 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 * List of responsibilities here
 
 **QA & Back-End Engineer - Joseph Gillespie**
-* List of responsibilities here
+* Work with the architect to develop acceptance criteria for features
+* Ensure that code is thoroughly tested and works according to acceptance criteria
+* Oversee writing and use of unit tests and integration tests
+* Assist with backend development when not occupied by testing
 
 **Backend-Engineer - Katy Gates**
 * List of responsibilities here
