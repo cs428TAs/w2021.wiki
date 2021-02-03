@@ -55,7 +55,7 @@ We'll start with stage 1 and see how far we make it before the semester ends.
 
 Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more features
 
-## Other Cool Functionality
+## Other Cool Functionality (to be added in future versions)
 
 If we have time, we'll add this functionality:
 * Notifications of incomplete series of books or movies you own
@@ -69,11 +69,65 @@ If we have time, we'll add this functionality:
 * Auto-grab book/movie covers, icons, etc.
 * Filter catalog by genre
 
-## Team Members
+## Deliverables
 
-* Matthew Cheney
-* Chayston Wood
-* Christian Lewis
-* Jason McDonald
-* Jordan Hall
-* Sam Smith
+## Roles
+
+### Leadership
+
+**Project Manager - Matthew Cheney**
+* Defines and interprets project requirements
+* Hosts weekly team meetings
+* Prepares and presents reports to investors (aka professor and TA)
+* Receives progress reports
+
+**Chief Architect - Jason McDonald**
+* Oversees implementation of project requirements
+* Receives progress reports
+* Receives QA reports
+
+### Front End
+
+**UI/UX Guru - Sam Smith**
+* Designs and implements user interface
+* Reports on status of front end to leadership
+* Assists The-Man-Behind-The-Curtain
+
+**The-Man-Behind-The-Curtain - Jordan Hall**
+* Implements functionality behind the user interface
+* Assists UI/UX Guru
+
+### Back End
+
+**API Artiste - Christian Lewis**
+* Builds handlers for API endpoints
+* Assists Database Dogg
+
+**Database Dogg - Chayston Wood**
+* Manages database schema
+* Connects database to back end
+* Assists API Artiste
+
+**Config Contractor - Matthew Cheney**
+* Sets up database on remote server
+* Provides connection credentials to Database Dogg
+
+### HTTP Bridge
+
+**Front End Ambassador - Jordan Hall**
+* Coordinates the needs of the front end with Back End Ambassador and Chief Architect
+
+**Back End Ambassador - Christian Lewis**
+* Coordinates the needs of the back end with Front End Ambassador and Chief Architect
+* Sets up back end deployment (API Gateway, Lambda, etc.)
+
+### QA
+
+**Integration Guy - Jason McDonald**
+* Responsible for integration tests of the entire system
+* Reports on QA to leadership
+* Assists Unit Test Guy
+
+**Unit Test Guy - Chayston Wood**
+* Responsible for unit tests of the entire system
+* Assists Integration Test Guy
