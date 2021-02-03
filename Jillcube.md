@@ -33,5 +33,4 @@ Frontend will be in Vue.js. If we decide to make the games in Unity, we may expe
 
 # Deliverables
 1. [Jillcube Wiki](https://github.com/cs428TAs/w2021/wiki/Jillcube)
-2. [Org Chart](https://drive.google.com/file/d/17XBQDGPoZ8UMaGfG_9jTbg8kxYfNNQjL/view?usp=sharing)
-2.1 [Org Chart Duties](https://docs.google.com/document/d/1h-CaMeBKDUBUzbQEA4ZxB3wsnv6m3AoVcAwodeCpLMo/edit?usp=sharing)
+2. [Org Chart](https://drive.google.com/file/d/17XBQDGPoZ8UMaGfG_9jTbg8kxYfNNQjL/view?usp=sharing)       2.1 [Org Chart Duties](https://docs.google.com/document/d/1h-CaMeBKDUBUzbQEA4ZxB3wsnv6m3AoVcAwodeCpLMo/edit?usp=sharing)
