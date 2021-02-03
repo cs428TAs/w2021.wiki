@@ -60,7 +60,10 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 * Assist with backend development when not occupied by testing
 
 **Backend-Engineer - Katy Gates**
-* List of responsibilities here
+* Be involved and participate in the overall application lifecycle
+* Main focus on coding and debugging the api
+* Collaborate with Front-end developers 
+* Define and communicate technical and design requirements of the api
 
 **Project Manager - Josh Beatty**
 * Establishing team milestones and deadlines
