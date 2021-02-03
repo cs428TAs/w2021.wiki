@@ -23,7 +23,7 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 
 
 ## Deliverables
-1. 
+1. [Org Chart](https://drive.google.com/file/d/19UJSMsMiGk5kxPgD1MxQhHhE0MHnvM00/view?usp=sharing)
 
 
 ### Nathan Constantino - Project Manager
