@@ -2,7 +2,14 @@
 I would like to drive from Provo to California but there's no way I'm going look on the map and check every city's weather between source and destination. There really isn't any other competition out there
 
 ### The What
-This takes your source and destination and plots the weather along your route. This will integrate interstate highway and mountain pass cameras as well as any other data we can get. The app will update you when conditions change
+This takes your source and destination and plots the weather along your route. This will integrate interstate highway and mountain pass cameras as well as any other data we can get. The app will update you when conditions change.
+
+Website with google maps component
+Lets you route a trip
+Checks some weather APIS for places on journey
+Visualizes the weather:
+- Map with radar data
+- List of cities with more detailed information, maybe road cameras
 
 ### The Why
 Driving in bad conditions can be dangerous 
@@ -19,14 +26,17 @@ Driving in bad conditions can be dangerous
 * Frontend dev
 
 ### Tech stack
-* Flutter
-* undecided
+* Git
+* Unit testing
+* Web app (HTML, CSS, Javascript)
+* Node?
+* Mockups in Figma
 
 ### Team Members
 * Ryan Graves
-* Brenan Mayhew
-* Joseph Nelson
-* Evan Nuss
-* Christopher Stevens
-* Jared Swensen
-* Madeleine Andersen
+* Brenan Mayhew- CS
+* Joseph Nelson- CE
+* Evan Nuss- CE
+* Christopher Stevens- CE
+* Jared Swensen- CS
+* Madeleine Andersen- CS
