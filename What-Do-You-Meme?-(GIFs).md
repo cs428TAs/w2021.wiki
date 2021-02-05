@@ -14,7 +14,7 @@ Features they want:
 * Uses the GIPHY keyboard for looking up "custom" GIFs
 * Automatic modes - captions or GIFs are provided w/o users looking for them
 
-## Team Members and [Org Chart](https://docs.google.com/document/d/1Jh5ssw4BvjXw3ru1UVvDMhc46IQ9-NqtB84inj-VSPw/edit?usp=sharing):
+# Team Members and [Org Chart](https://docs.google.com/document/d/1Jh5ssw4BvjXw3ru1UVvDMhc46IQ9-NqtB84inj-VSPw/edit?usp=sharing):
 * Tyler Brown
 * Tyler Duncan
 * Zack Battenfield
@@ -22,8 +22,8 @@ Features they want:
 * Jackson Howe
 * Gideon Stowell
 
-## Weekly Deliverables
+# Weekly Deliverables
 * [Org chart & roles](https://docs.google.com/document/d/1Jh5ssw4BvjXw3ru1UVvDMhc46IQ9-NqtB84inj-VSPw/edit?usp=sharing)
 
-## Weekly Status Reports
+# Weekly Status Reports
 * [Week 1](https://drive.google.com/file/d/1cIq_6YQlc8fkLPpD_8rJUOUPjjFLIrzz/view?usp=sharing)
