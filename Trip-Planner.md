@@ -34,6 +34,10 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 ### Official Team, Roles and Responsibilities
 
 #### Conner Charles - Project Manager
+* Responsible for team logistics and hosting weekly meetings
+* Creates and refines features for product
+* Code review and co-final word on design decision
+* Helps out with frontend/backend development when needed
 
 #### Jacob Ridgwell - Chief Architect
 * Responsible for creating coherent design and ensure unified vision
