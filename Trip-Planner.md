@@ -34,24 +34,35 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 ### Official Team, Roles and Responsibilities
 
 #### Conner Charles - Project Manager
-* Responsible for team logistics and hosting weekly meetings
-* Creates and refines features for product
-* Code review and co-final word on design decision
-* Helps out with frontend/backend development when needed
+* 
 
 #### Jacob Ridgwell - Chief Architect
 * Responsible for creating coherent design and ensure unified vision
-* Code review and final word on design decisions
+* Code review and co-final word on design decisions
 * Contribute to frontend development
 * Communicate directly with each team and with the PM
 
 #### Danielle Davidson - Frontend Developer
+* Major contributor to frontend code
+* QA
+* Perform usability studies
+* Write tests to ensure code quality
 
 #### Cameron Brown - Frontend Developer
+* Create Prototypes
+* Perform usability studies
+* Major contributor to frontend code
+* Write tests to ensure code quality
 
 #### Forrest Olson - Backend Developer
+* Integrate backend and frontend
+* Major contributor to Backend code
+* Write tests to ensure code quality
 
 #### Chad Beardall - Backend Developer
+* Scaffolding and data flow
+* Major contributor to Backend code
+* Write tests to ensure code quality
 
 ### Status Reports
 
