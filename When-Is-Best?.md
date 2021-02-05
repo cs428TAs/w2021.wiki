@@ -1,6 +1,6 @@
 # Deliverables
 
-  1. Organization Chart and Role Requirements
+  1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2021/wiki/Organization-Chart-and-Role-Requirements)
 
 # The Past
 
