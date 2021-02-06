@@ -10,7 +10,7 @@ Project Manager (Ryan)
 
 Chief Architect (Joshua)
 
-* Responsible for creation of pipelines for CI/CD and conceptual integrity of the system
+* Responsible for creation of pipelines for CI/CD and conceptual integrity of the system.
 * Determine paradigm(s), monitor organizations, and review all pull requests to master branch to ensure quality.
 * If necessary, divide or reorganize teams for improved development.
 
@@ -22,9 +22,9 @@ Quality Assurance (Daniel)
 
 Database Architect/Manager (Steven)
 
-* Main source of communication with Manager and Front End team
-* Authority to make decisions when opinions are split between the two
-* Same tasks as a Back End Developer
+* Main source of communication with Manager and Front End team.
+* Authority to make decisions when opinions are split between the two.
+* Same tasks as a Back End Developer.
 
 Back End Developer (Morgan)
 
@@ -32,6 +32,9 @@ Back End Developer (Morgan)
 * Manage and update server using AWS as needed.
 
 UI/UX Designer (Madison)
+
+* Model the front end for best aesthetic appeal.
+* Find or otherwise create components/models to achieve said purpose.
 
 Front End Developer (Zac & JT)
 
@@ -42,4 +45,4 @@ Integration Expert (Lucas)
 
 *  Researching how to integrate product into other communication channels (slack, zoom, etc.)
 *  Ensuring front end team is developing in a way where such integrations would be possible.
-*  Lead coder of accomplishing said task
+*  Lead coder of accomplishing said task.
