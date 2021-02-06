@@ -22,3 +22,5 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 * Bronwen May, Product Manager
 * Parker Murray, Developer
 * Derek Weber, Tester
+
+Status Report #1 : https://docs.google.com/spreadsheets/d/1STX0Y921SdNUn8Yc16iUsNY35I5pVt6t-B5HVyd_2Fk/edit?usp=sharing
