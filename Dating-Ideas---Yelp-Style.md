@@ -9,11 +9,14 @@ We have apps like Yelp that handle our restaurant cravings, now let us create on
 
 This app should be able to filter locations/ideas based on one's dating needs, whether it's a first date or a dating night for couples, whether it's a chill date or a romantic one, or whether it's private or great for group dates. The great thing this app could provide though is a platform for reviews specific to how a location can fulfill our dating needs!
 
+## Weekly Status Report
+[Weekly Status Report](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
+
 ## Project Team
 
-[Organizational Chart](https://docs.google.com/drawings/d/e/2PACX-1vR8rDc-qPd6A_biARAb1HrZjiwzEiAaytUhIAuYRJTCl9Y6oV8IB6GTPFUAsTGjkCHtd4EQdAdEO-sg/pub?w=1440&h=1080)
+![Organizational Chart](https://docs.google.com/drawings/d/e/2PACX-1vR8rDc-qPd6A_biARAb1HrZjiwzEiAaytUhIAuYRJTCl9Y6oV8IB6GTPFUAsTGjkCHtd4EQdAdEO-sg/pub?w=720&h=540)
 
-[Project Roles](https://docs.google.com/document/d/e/2PACX-1vQVwezj0e3_azhqZuBNv7xtMKLzr4aVVUaTpvzdujTu8dmzanMLJfyoay_nEPFCP2Hp4u7fugENqKPj/pub)
+[View Definition of Project Roles Here.](https://docs.google.com/document/d/e/2PACX-1vQVwezj0e3_azhqZuBNv7xtMKLzr4aVVUaTpvzdujTu8dmzanMLJfyoay_nEPFCP2Hp4u7fugENqKPj/pub)
 
 * Sam Meng - Chief Architect, Backend Developer
 * Justin Yu - Project Manager, Frontend Developer
@@ -50,7 +53,4 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 3) Add new Date Idea Interface
 6) Filters based on Interests
 5) Profile Page
-
-### Weekly Status Report
-[Weekly Status Report](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
 
