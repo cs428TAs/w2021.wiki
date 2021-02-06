@@ -11,11 +11,14 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 ## Project Team
 
-* Sam Meng
-* Justin Yu
-* Zach Richards
-* Brandon Scott
-* Zhi-Hao Tsai
+[Organizational Chart](https://docs.google.com/drawings/d/e/2PACX-1vR8rDc-qPd6A_biARAb1HrZjiwzEiAaytUhIAuYRJTCl9Y6oV8IB6GTPFUAsTGjkCHtd4EQdAdEO-sg/pub?w=1440&h=1080)
+[Project Roles](https://docs.google.com/document/d/e/2PACX-1vQVwezj0e3_azhqZuBNv7xtMKLzr4aVVUaTpvzdujTu8dmzanMLJfyoay_nEPFCP2Hp4u7fugENqKPj/pub)
+
+* Sam Meng - Chief Architect, Backend Developer
+* Justin Yu - Project Manager, Frontend Developer
+* Zach Richards - UI/UX Designer, Frontend Developer
+* Brandon Scott - Test Manager, Developer
+* Zhi-Hao Tsai -  Database Manager, Developer
 
 ## Project Requirements
 
