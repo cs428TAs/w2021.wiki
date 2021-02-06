@@ -16,9 +16,9 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Get a buff celebrity to endorse the app
 
 
-### Team Members:
-* Jordan Gruenewald
-* Israel Lopez
-* Bronwen May
-* Parker Murray
-* Derek weber
+### Team Members & Roles
+* Jordan Gruenewald, Chief Architect
+* Israel Lopez, Developer 
+* Bronwen May, Product Manager
+* Parker Murray, Developer
+* Derek Weber, Tester
