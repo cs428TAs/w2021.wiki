@@ -47,5 +47,5 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 6) Filters based on Interests
 5) Profile Page
 
-#### Weekly Status Report
+### Weekly Status Report
 
