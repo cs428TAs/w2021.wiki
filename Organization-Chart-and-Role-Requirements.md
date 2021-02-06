@@ -4,18 +4,42 @@ The whenisbestteam breaks down into three basic teams: Management, Front End (We
 
 Project Manager (Ryan)
 
+* Responsible for the organization and completion of all in-class deliverables.
+* Determine paradigm(s), monitor organizations, and review all pull requests to master branch to ensure quality.
+* Owner of GitHub repository, ultimately all changes to said repository will be approved by him.
+
 Chief Architect (Joshua)
+
+* Responsible for creation of pipelines for CI/CD and conceptual integrity of the system
+* Determine paradigm(s), monitor organizations, and review all pull requests to master branch to ensure quality.
+* If necessary, divide or reorganize teams for improved development.
 
 Quality Assurance (Daniel)
 
+* Create test cases for subbranch code submissions.
+* Review all pull requests to master branch to ensure quality.
+* Council with team members about any changes needed to assure quality.
+
 Database Architect/Manager (Steven)
+
+* Main source of communication with Manager and Front End team
+* Authority to make decisions when opinions are split between the two
+* Same tasks as a Back End Developer
 
 Back End Developer (Morgan)
 
+* Create components and logic to retrieve information for front end use, such as: user information,  at an optimized call speed.
+* Manage and update server using AWS as needed.
+
 UI/UX Designer (Madison)
 
-Front End Developer (JT)
+Front End Developer (Zac & JT)
 
-Front End Developer (Zac)
+* Use Typescript and react library to implement and display UX/UI.
+* Collaborate with Back End team to establish methodology and content of communication between the two ends.
 
 Integration Expert (Lucas)
+
+*  Researching how to integrate product into other communication channels (slack, zoom, etc.)
+*  Ensuring front end team is developing in a way where such integrations would be possible.
+*  Lead coder of accomplishing said task
