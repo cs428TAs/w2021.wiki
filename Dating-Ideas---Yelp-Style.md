@@ -48,4 +48,5 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 5) Profile Page
 
 ### Weekly Status Report
+[Weekly Status Report](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
 
