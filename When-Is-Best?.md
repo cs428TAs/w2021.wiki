@@ -1,3 +1,7 @@
+# Status Report
+
+  1. [2/6 (Week 1) Status Report](https://drive.google.com/file/d/1GsHM-wNfyp0jhH6ffXI5vleXoVp6-o0C/view?usp=sharing)
+
 # Deliverables
 
   1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2021/wiki/Organization-Chart-and-Role-Requirements)
