@@ -25,6 +25,8 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 ## Deliverables
 1. [Org Chart](https://drive.google.com/file/d/19UJSMsMiGk5kxPgD1MxQhHhE0MHnvM00/view?usp=sharing)
 
+## Status Reports
+1. [02/05/2021](https://drive.google.com/file/d/1WjfL_8KbcYrY-orrySDFaNvPqkJWHNuW/view?usp=sharing)
 
 ### Nathan Constantino - Project Manager
 - responsible for submitting time cards
