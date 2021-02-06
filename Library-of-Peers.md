@@ -75,7 +75,7 @@ If we have time, we'll add this functionality:
 
 ## Status Reports
 
-[Feb 6](https://drive.google.com/file/d/13f2fKW-t87H5AaVmCZWAayBGG5gJnVZQ/view?usp=sharing)
+1. [Feb 6](https://drive.google.com/file/d/13f2fKW-t87H5AaVmCZWAayBGG5gJnVZQ/view?usp=sharing)
 
 ## Roles
 
