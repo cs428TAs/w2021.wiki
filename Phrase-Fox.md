@@ -44,8 +44,13 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 
 ## Roles and Responsibilities
 
-**Chief Architect - Kyler Gates**
-* List of responsibilities here
+**Chief Architect & Front-End Engineer - Kyler Gates**
+* Designing and revising a project’s structure
+* Distributing development tasks to each team 
+* Separating a project’s goal into several smaller solvable problems
+* Communicating needs from teams
+* Working with Quality Assurance (QA) to test project code for errors 
+* Writing code for development
 
 **UI/UX Designer & Front-End Engineer - Heeyeon Lee**
 * List of responsibilities here
