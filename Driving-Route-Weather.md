@@ -40,3 +40,9 @@ Driving in bad conditions can be dangerous
 * Christopher Stevens- CE
 * Jared Swensen- CS
 * Madeleine Andersen- CS
+
+### Deliverables
+* [Org Chart](https://docs.google.com/document/d/1sKTRUstdv8F6zwrLBQp_JhHI8oPDF3uZKadWEVod0Ps/edit?usp=sharing) 
+
+### Status Reports
+* [Feb 1 - Feb 7 (#1)](https://docs.google.com/spreadsheets/d/12fAudB0ZI0Oxu4lXP_CPovpamaKhVfO9r5rnfHQfUhg/edit?usp=sharing)
