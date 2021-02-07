@@ -53,10 +53,15 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 * Writing code for development
 
 **UI/UX Designer & Front-End Engineer - Heeyeon Lee**
-* List of responsibilities here
+* Design user interface and experience
+* Be involved and participate in the overall application lifecycle
+* Focus on coding and debugging the app
+* Collaborate with Back-end developers 
 
 **Front-End Engineer - Jacob Nicholls**
-* List of responsibilities here
+* Be involved and participate in the overall application lifecycle
+* Focus on coding and debugging the app
+* Collaborate with Back-end developers 
 
 **QA & Back-End Engineer - Joseph Gillespie**
 * Work with the architect to develop acceptance criteria for features
