@@ -34,12 +34,12 @@ Driving in bad conditions can be dangerous
 
 ### Team Members
 * Ryan Graves
-* Brenan Mayhew- CS
-* Joseph Nelson- CE
-* Evan Nuss- CE
-* Christopher Stevens- CE
-* Jared Swensen- CS
-* Madeleine Andersen- CS
+* Brenan Mayhew
+* Joseph Nelson
+* Evan Nuss
+* Christopher Stevens
+* Jared Swensen
+* Madeleine Andersen
 
 ### Deliverables
 * [Org Chart](https://docs.google.com/document/d/1sKTRUstdv8F6zwrLBQp_JhHI8oPDF3uZKadWEVod0Ps/edit?usp=sharing) 
