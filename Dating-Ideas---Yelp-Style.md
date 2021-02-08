@@ -9,8 +9,8 @@ We have apps like Yelp that handle our restaurant cravings, now let us create on
 
 This app should be able to filter locations/ideas based on one's dating needs, whether it's a first date or a dating night for couples, whether it's a chill date or a romantic one, or whether it's private or great for group dates. The great thing this app could provide though is a platform for reviews specific to how a location can fulfill our dating needs!
 
-## Weekly Status Report 2/6
-[Weekly Status Report](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
+## Weekly Status Report
+[Weekly Status Report 2/6](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
 
 ## Project Team
 
