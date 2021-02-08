@@ -9,12 +9,15 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 
 ### Features
 * Idea page
- * Like Trello, specifically for planning
+  * Like Trello, specifically for planning
+  * Plan A, B, C indicators
 * Planning/calendar page
- * Will have columns from idea page as horizontal list at the top
- * Drag and drop cards from columns onto calendar
- * No set times, can be optional on card
- * Scale in and out calendar view (day, week, month)
+  * Will have columns from idea page as horizontal list at the top
+  * Drag and drop cards from horizontal idea columns, that were created on the idea page, onto calendar
+  * Plan A, B, C functionality. EG: Cards that sit on top of each other
+  * No set times, can be optional on card
+  * Scale in and out calendar view (day, week, month)
+
 
 ### Dev timeline
 * Brainstorm features/functionality
