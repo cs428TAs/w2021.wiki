@@ -24,6 +24,7 @@ Features they want:
 
 # Weekly Deliverables
 * [Org chart & roles](https://docs.google.com/document/d/1Jh5ssw4BvjXw3ru1UVvDMhc46IQ9-NqtB84inj-VSPw/edit?usp=sharing)
+* [Requirements] (https://docs.google.com/document/d/1rQwM_8tsK_BscNMwj2wriTBEvJEM_FOfBNx-ZjehIEA/edit?usp=sharing)
 
 # Weekly Status Reports
 * [Week 1](https://drive.google.com/file/d/1cIq_6YQlc8fkLPpD_8rJUOUPjjFLIrzz/view?usp=sharing)
