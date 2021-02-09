@@ -8,7 +8,7 @@ Trip Planner (name tbd) fills a surprising gap in the trip planning market. Trip
 The vast majority of vacationers don't want to plan their trip hour by hour, but they want at least some kind of idea or place to jot down their ideas for what to do, where to go, and when do it, but not be bogged down by the overly complex and strict nature of other trip planners
 
 ### Features
-https://docs.google.com/document/d/1sS6TkUue7dZf1-Zt7tc_JNDzM4pJuscEpBVPqFEXFRA/edit?usp=sharing
+[Requirements](https://docs.google.com/document/d/1sS6TkUue7dZf1-Zt7tc_JNDzM4pJuscEpBVPqFEXFRA/edit?usp=sharing)
 
 * Idea page
   * Like Trello, specifically for planning
