@@ -28,3 +28,4 @@ Features they want:
 
 # Weekly Status Reports
 * [Week 1](https://drive.google.com/file/d/1cIq_6YQlc8fkLPpD_8rJUOUPjjFLIrzz/view?usp=sharing)
+* [Week 2](https://drive.google.com/file/d/1FBcpwIvHMfA1m8OksfnQyDCq42zjhUZT/view?usp=sharing)
