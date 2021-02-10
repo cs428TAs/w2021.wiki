@@ -47,6 +47,6 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Make sure the project is up to standard
 
 ## Status Reports
-Status Report #1 : https://docs.google.com/spreadsheets/d/1STX0Y921SdNUn8Yc16iUsNY35I5pVt6t-B5HVyd_2Fk/edit?usp=sharing
+[Status Report #1](https://docs.google.com/spreadsheets/d/1STX0Y921SdNUn8Yc16iUsNY35I5pVt6t-B5HVyd_2Fk/edit?usp=sharing)
 
 ## Deliverables
