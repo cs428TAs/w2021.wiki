@@ -17,10 +17,32 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 
 ### Team Members & Roles
+* Parker Murray, Product Manager
+- Organize meetings and plan sprints
+- Communicate with professor and TA
+- Delegate workloads as teams finish
+- Assist teams in development as needed
 * Jordan Gruenewald, Chief Architect
-* Israel Lopez, Developer 
-* Bronwen May, Product Manager
-* Parker Murray, Developer
-* Derek Weber, Tester
+- Plan the overall structure of the project
+- Institute design patterns
+- Decide on technology being used
+- Make documentation and flowcharts
+- Ensure that development teams are interacting in the desired way
+- Assist teams in development as needed
+* Israel Lopez, Backend Engineer
+- Developing APIs
+- Setting up backend services
+- Coordinate with front end on progress
+- Database management
+- Write unit tests for code
+* Bronwen May, UI/UX Engineer
+- Designing the frontend
+- Developing the frontend code
+- Study user usability designs
+- Write unit tests for code
+* Derek Weber, QA
+- In charge of integration testing
+- Reviewing other people's unit tests
+- Make sure the project is up to standard
 
 Status Report #1 : https://docs.google.com/spreadsheets/d/1STX0Y921SdNUn8Yc16iUsNY35I5pVt6t-B5HVyd_2Fk/edit?usp=sharing
