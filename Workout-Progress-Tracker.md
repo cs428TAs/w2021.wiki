@@ -49,4 +49,6 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 ## Status Reports
 [Status Report #1](https://docs.google.com/spreadsheets/d/1STX0Y921SdNUn8Yc16iUsNY35I5pVt6t-B5HVyd_2Fk/edit?usp=sharing)
 
+
 ## Deliverables
+[Organization Chart](https://lucid.app/lucidchart/invitations/accept/a6596077-7a84-4e7d-9faa-7ba1e4e0284a)
