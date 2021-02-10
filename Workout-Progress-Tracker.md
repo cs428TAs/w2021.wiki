@@ -53,4 +53,4 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 
 ## Deliverables
-[Organization Chart](https://lucid.app/lucidchart/invitations/accept/a6596077-7a84-4e7d-9faa-7ba1e4e0284a)
+[Organization Chart](https://drive.google.com/file/d/1cgtbqud4kn3Z9hUAMxYVDuGsvPgjM15W/view?usp=sharing)
