@@ -17,30 +17,30 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 
 ### Team Members & Roles
-# Parker Murray, Product Manager
+#### Parker Murray, Product Manager
 - Organize meetings and plan sprints
 - Communicate with professor and TA
 - Delegate workloads as teams finish
 - Assist teams in development as needed
-# Jordan Gruenewald, Chief Architect
+#### Jordan Gruenewald, Chief Architect
 - Plan the overall structure of the project
 - Institute design patterns
 - Decide on technology being used
 - Make documentation and flowcharts
 - Ensure that development teams are interacting in the desired way
 - Assist teams in development as needed
-# Israel Lopez, Backend Engineer
+#### Israel Lopez, Backend Engineer
 - Developing APIs
 - Setting up backend services
 - Coordinate with front end on progress
 - Database management
 - Write unit tests for code
-# Bronwen May, UI/UX Engineer
+#### Bronwen May, UI/UX Engineer
 - Designing the frontend
 - Developing the frontend code
 - Study user usability designs
 - Write unit tests for code
-# Derek Weber, QA
+#### Derek Weber, QA
 - In charge of integration testing
 - Reviewing other people's unit tests
 - Make sure the project is up to standard
