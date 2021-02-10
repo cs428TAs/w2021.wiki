@@ -29,6 +29,7 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 - Make documentation and flowcharts
 - Ensure that development teams are interacting in the desired way
 - Assist teams in development as needed
+- Manage Git branches and pull requests
 #### Israel Lopez, Backend Engineer
 - Developing APIs
 - Setting up backend services
