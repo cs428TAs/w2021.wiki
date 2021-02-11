@@ -24,6 +24,7 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 
 ## Deliverables
 1. [Org Chart](https://drive.google.com/file/d/19UJSMsMiGk5kxPgD1MxQhHhE0MHnvM00/view?usp=sharing)
+2. [Feature List](https://docs.google.com/document/d/1DamoIlxQUWp_JnFnV9LOS3_Id6DEGrE7-B8XhbKneMg/edit)
 
 ## Status Reports
 1. [02/05/2021](https://drive.google.com/file/d/1WjfL_8KbcYrY-orrySDFaNvPqkJWHNuW/view?usp=sharing)
