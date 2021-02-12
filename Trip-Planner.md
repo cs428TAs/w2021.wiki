@@ -72,7 +72,7 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Major contributor to Backend code
 * Write tests to ensure code quality
 
-### Status Reports
-1. [Status Report 1](https://docs.google.com/spreadsheets/d/1A4DgM-zY6sSUZN4-3ZOl0r6CiJRg7Aw8jUNGqYnNtwg/edit#gid=0)
+### [Status Reports](https://docs.google.com/spreadsheets/d/1A4DgM-zY6sSUZN4-3ZOl0r6CiJRg7Aw8jUNGqYnNtwg/edit#gid=0)
+Each week on a different tab
 ### Deliverables
 1. [Org Chart](https://drive.google.com/file/d/19liff-GXrTjs0FitVU7yV8-wJkxeEHkI/view?usp=sharing)
