@@ -54,3 +54,4 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 ## Deliverables
 [Organization Chart](https://drive.google.com/file/d/1cgtbqud4kn3Z9hUAMxYVDuGsvPgjM15W/view?usp=sharing)
+[Project Requirements](https://docs.google.com/document/d/1Wx7JWBxYVbGF7jDNeWtxHJJYDf5gXxUea7MczL0NHVA/edit?usp=sharing)
