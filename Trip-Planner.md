@@ -76,3 +76,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 Each week on a different tab
 ### Deliverables
 1. [Org Chart](https://drive.google.com/file/d/19liff-GXrTjs0FitVU7yV8-wJkxeEHkI/view?usp=sharing)
+2. [Project requirements](https://docs.google.com/document/d/1sS6TkUue7dZf1-Zt7tc_JNDzM4pJuscEpBVPqFEXFRA/edit?usp=sharing)
