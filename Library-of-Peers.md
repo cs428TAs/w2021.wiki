@@ -72,6 +72,7 @@ If we have time, we'll add this functionality:
 ## Deliverables
 
 1. [Team Organization](https://cheneycreations.com/cs428/TeamOrganizationChart.png)
+2. [Requirements](https://docs.google.com/spreadsheets/d/1MiJBsG4lmiIKYVXaBiGn5zciwaYpNgDlByQK0nXOunc/edit?usp=sharing)
 
 ## Status Reports
 
