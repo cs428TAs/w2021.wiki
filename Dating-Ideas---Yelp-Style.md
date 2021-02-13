@@ -11,6 +11,7 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 ## Weekly Status Report
 [Weekly Status Report 2/6](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
+
 [Weekly Status Report 2/13](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
 
 ## Project Team
