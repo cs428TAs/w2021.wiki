@@ -25,6 +25,7 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 * Zhi-Hao Tsai -  Database Manager, Developer
 
 ## Project Requirements
+[project requirement](https://docs.google.com/document/d/e/2PACX-1vRvcn8JaJ2NXbEa687vdlOeKOHsx_kvWBMnSh2XraTJPxwFDSFUkI4HYbWpMDUh0Ko5Yz4FWxbCwca5/pub)
 
 ### Back-End
 
