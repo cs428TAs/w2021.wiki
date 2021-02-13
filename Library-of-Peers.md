@@ -58,7 +58,7 @@ Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more fea
 ## Deliverables
 
 1. [Team Organization](https://cheneycreations.com/cs428/TeamOrganizationChart.png)
-2. [Requirements](https://docs.google.com/spreadsheets/d/1MiJBsG4lmiIKYVXaBiGn5zciwaYpNgDlByQK0nXOunc/edit?usp=sharing)
+2. [Requirements](https://drive.google.com/file/d/1VE6krBhNQBY2GyWv7DG262dCpETfafen/view?usp=sharing)
 
 ## Status Reports
 
