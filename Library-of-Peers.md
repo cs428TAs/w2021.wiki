@@ -55,20 +55,6 @@ We'll start with stage 1 and see how far we make it before the semester ends.
 
 Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more features
 
-## Other Cool Functionality (to be added in future versions)
-
-If we have time, we'll add this functionality:
-* Notifications of incomplete series of books or movies you own
-* Recommendations of items similar to yours (take inspiration from Netflix's algorithm)
-* Ability to search all of friends' catalogs for a specific item
-* Track to whom you've lent a given item
-* Push notifications reminding you to return borrowed items
-* Automatic barcode scanner for adding items to your catalog
-* In-app messaging system
-* Auto-fill info when adding books
-* Auto-grab book/movie covers, icons, etc.
-* Filter catalog by genre
-
 ## Deliverables
 
 1. [Team Organization](https://cheneycreations.com/cs428/TeamOrganizationChart.png)
