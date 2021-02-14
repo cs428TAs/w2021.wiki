@@ -40,3 +40,4 @@ Frontend will be in Vue.js. If we decide to make the games in Unity, we may expe
 
 # Status Reports
 Feb 05 [Status Report](https://docs.google.com/spreadsheets/d/1TARoWFVEMIBz6pp4qIR0ikz_GBFQ0f8hQrQuYRAPSnU/edit?usp=sharing)
+Feb 12 [Status Report](https://docs.google.com/spreadsheets/d/1tIeF10GJnv5Dw8oBv-mYcbF54PUb0PivWM8ykl6MiP4/edit?usp=sharing)
