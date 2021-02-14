@@ -5,6 +5,7 @@
 # Deliverables
 
   1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2021/wiki/Organization-Chart-and-Role-Requirements)
+  2. [Project Requirements](https://docs.google.com/document/d/1a2CD767nEv0hqfAI-cgB77XU2CZWpvu7xkcYtIFNK9E/edit?usp=sharing)
 
 # The Past
 
