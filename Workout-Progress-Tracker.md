@@ -58,3 +58,5 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 [Organization Chart](https://drive.google.com/file/d/1cgtbqud4kn3Z9hUAMxYVDuGsvPgjM15W/view?usp=sharing)
 
 [Project Requirements](https://docs.google.com/document/d/1Wx7JWBxYVbGF7jDNeWtxHJJYDf5gXxUea7MczL0NHVA/edit?usp=sharing)
+
+[Grantt Chart](https://docs.google.com/spreadsheets/d/1IOdFqSR4RGqCr9P1N9BQ26uVncmaUY5HI76kmM8yRlw/edit?usp=sharing)
