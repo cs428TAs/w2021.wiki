@@ -1,3 +1,5 @@
+_Formerly "What Do You Meme?"_
+
 # Project Summary
 Use Websockets and the GIPHY API to recreate the game _What Do You Meme?_. For those unfamiliar, it is similar to _Apples to Apples_, but using GIFs instead of words, with the player selecting the best caption card that was played for that particular GIF.
 
@@ -25,7 +27,9 @@ Features they want:
 # Weekly Deliverables
 * [Org chart & roles](https://docs.google.com/document/d/1Jh5ssw4BvjXw3ru1UVvDMhc46IQ9-NqtB84inj-VSPw/edit?usp=sharing)
 * [Requirements](https://docs.google.com/document/d/1rQwM_8tsK_BscNMwj2wriTBEvJEM_FOfBNx-ZjehIEA/edit?usp=sharing)
+* [GANTT Chart](https://docs.google.com/spreadsheets/d/1UsVPQt-SjnIBbhbXOp046gxAVhVo3fjguBkhY0IgCSE/edit?usp=sharing) & [PERT Chart](https://drive.google.com/file/d/1qWjHOeaYterbsZ3JAyoEVRGd2xdxMo2G/view?usp=sharing)
 
 # Weekly Status Reports
 * [Week 1](https://drive.google.com/file/d/1cIq_6YQlc8fkLPpD_8rJUOUPjjFLIrzz/view?usp=sharing)
 * [Week 2](https://drive.google.com/file/d/1FBcpwIvHMfA1m8OksfnQyDCq42zjhUZT/view?usp=sharing)
+* [Week 3](https://drive.google.com/file/d/1duT8TAnTjOTbjlvCVE1B2pAxODZOKF6Q/view?usp=sharing)
