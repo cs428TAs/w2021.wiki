@@ -18,7 +18,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6  | [[Trip Planner]] | 6
 7  | [[Driving Route Weather]] | 7
 8  | [[Workout Progress Tracker]] | 5
-9  | [[What Do You Meme? (GIFs)]] | 6
+9  | [[What GIFs?]] | 6
 10  | [[Group Activity Decider]] | 6
 
 
