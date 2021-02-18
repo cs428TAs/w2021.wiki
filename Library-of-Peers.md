@@ -1,13 +1,4 @@
 # Library of Peers
-Name subject to change. Feel free to suggest better ideas.
-
-### Potential Names
-
-* Bookshelf
-* ShelfShare or ShareShelf
-* Alexandria
-* iHave
-* Collectors Catalog/Files/Register/Store
 
 ## The Problem
 
