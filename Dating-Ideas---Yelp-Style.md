@@ -48,7 +48,7 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 ### Front-End
 
 #### Technologies
-* React-Native, possibly with Expo tools
+* Flutter
 * Focus on Mobile Apps
 
 #### Functionality Priority
