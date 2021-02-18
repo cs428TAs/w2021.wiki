@@ -29,6 +29,8 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 ## Project Requirements
 [See Project Requirements Page here](https://docs.google.com/document/d/e/2PACX-1vRvcn8JaJ2NXbEa687vdlOeKOHsx_kvWBMnSh2XraTJPxwFDSFUkI4HYbWpMDUh0Ko5Yz4FWxbCwca5/pub)
 
+## PERT chart and Gantt Chart
+
 ### Back-End
 
 #### API Priorities
