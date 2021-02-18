@@ -1,3 +1,13 @@
+### Deliverables
+* [Org Chart](https://docs.google.com/document/d/1sKTRUstdv8F6zwrLBQp_JhHI8oPDF3uZKadWEVod0Ps/edit?usp=sharing)
+* [Project Requirements](https://docs.google.com/document/d/17KzwPxKdsFiAiCKqX-MvpJMCQLcOQAdjBgbwJOWR_0I/edit) 
+* [PERT chart] (https://drive.google.com/file/d/17spzRw3c5ZzhrlVCZQZCjUCoOfRhWt__/view?usp=sharing)
+* [GANT chart] (https://docs.google.com/spreadsheets/d/1gJkegb2QnxxaqIDy8fph6a6GXW3o3yyMjDxo7if63_w/edit?usp=sharing)
+
+### Status Reports
+* [Feb 1 - Feb 7 (#1)](https://docs.google.com/spreadsheets/d/12fAudB0ZI0Oxu4lXP_CPovpamaKhVfO9r5rnfHQfUhg/edit?usp=sharing)
+* [Feb 8 - Feb 13 (#2)](https://docs.google.com/spreadsheets/d/1hGseTLHsVOoP60OHtcvXN2tXd_qfB585NUB6xWat1_E/edit#gid=1291793589)
+
 ### The Problem
 I would like to drive from Provo to California but there's no way I'm going look on the map and check every city's weather between source and destination. There really isn't any other competition out there
 
@@ -41,10 +51,3 @@ Driving in bad conditions can be dangerous
 * Jared Swensen
 * Madeleine Andersen
 
-### Deliverables
-* [Org Chart](https://docs.google.com/document/d/1sKTRUstdv8F6zwrLBQp_JhHI8oPDF3uZKadWEVod0Ps/edit?usp=sharing)
-* [Project Requirements](https://docs.google.com/document/d/17KzwPxKdsFiAiCKqX-MvpJMCQLcOQAdjBgbwJOWR_0I/edit) 
-
-### Status Reports
-* [Feb 1 - Feb 7 (#1)](https://docs.google.com/spreadsheets/d/12fAudB0ZI0Oxu4lXP_CPovpamaKhVfO9r5rnfHQfUhg/edit?usp=sharing)
-* [Feb 8 - Feb 13 (#2)](https://docs.google.com/spreadsheets/d/1hGseTLHsVOoP60OHtcvXN2tXd_qfB585NUB6xWat1_E/edit#gid=1291793589)
