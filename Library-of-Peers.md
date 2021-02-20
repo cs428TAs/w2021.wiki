@@ -51,7 +51,7 @@ Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more fea
 1. [Team Organization](https://cheneycreations.com/cs428/TeamOrganizationChart.png)
 2. [Requirements](https://docs.google.com/spreadsheets/d/1MiJBsG4lmiIKYVXaBiGn5zciwaYpNgDlByQK0nXOunc/edit?usp=sharing)
 3. [PERT Chart](https://lucid.app/documents/view/53a43437-0a21-482d-88c2-d97d1b5d255d)
-4. [Gantt Chart](https://lucid.app/lucidchart/invitations/accept/33abead0-e714-4bce-bbd9-83ef0a3e97a8)
+4. [Gantt Chart](https://lucid.app/documents/view/128a34f8-572e-4041-b4d3-706b6f725ae1)
 
 ## Status Reports
 
