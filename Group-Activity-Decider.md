@@ -23,9 +23,9 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 
 
 ## Deliverables
-1. [Org Chart](https://drive.google.com/file/d/19UJSMsMiGk5kxPgD1MxQhHhE0MHnvM00/view?usp=sharing)
-2. [Project Requirements](https://docs.google.com/document/d/1DamoIlxQUWp_JnFnV9LOS3_Id6DEGrE7-B8XhbKneMg/edit)
-3. [PERT Chart](https://drive.google.com/file/d/1l9-v7mQC8PKD61UBg_rMGoZKWOXUhcY2/view?usp=sharing)
+2. [Org Chart](https://drive.google.com/file/d/19UJSMsMiGk5kxPgD1MxQhHhE0MHnvM00/view?usp=sharing)
+3. [Project Requirements](https://docs.google.com/document/d/1DamoIlxQUWp_JnFnV9LOS3_Id6DEGrE7-B8XhbKneMg/edit)
+4. [PERT Chart](https://drive.google.com/file/d/1l9-v7mQC8PKD61UBg_rMGoZKWOXUhcY2/view?usp=sharing)
    [Gantt Chart](https://drive.google.com/file/d/1XLOB_sBXyrR6-loSoCB9VzbJbO_xCTUN/view?usp=sharing)
 
 ## Status Reports
