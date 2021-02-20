@@ -13,6 +13,7 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 [Weekly Status Report 2/6](https://docs.google.com/spreadsheets/d/e/2PACX-1vSESY2VWIqnNo_Vy5iBTOhDvdT6ZGRO-rLMZvNgcgZcLHLTsqGlCu7YZlt-bbrFZQQeXEvEDMBNxmDk/pubhtml)
 
 [Weekly Status Report 2/13](https://docs.google.com/spreadsheets/d/1Jt3ZLz35qIbQCGhR9GLUZ6NJ0qxygn1VwK3Outrs25k/edit#gid=676720049)
+[Weekly Status Report 2/20]()
 
 ## Project Team
 
@@ -30,7 +31,8 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 [See Project Requirements Page here](https://docs.google.com/document/d/e/2PACX-1vRvcn8JaJ2NXbEa687vdlOeKOHsx_kvWBMnSh2XraTJPxwFDSFUkI4HYbWpMDUh0Ko5Yz4FWxbCwca5/pub)
 
 ## PERT chart and Gantt Chart
-
+[PERT Chart](https://drive.google.com/file/d/1SRrVSGnvSeXqM0rMLB2LqPg6D6IZr77R/view?usp=sharing)
+[Gannt Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vT4rdQqdoDY63dlEt9tb1JF-QsdtWzrZGqdmmpCoJtb9QMA_dwBYavuEkZ6bRJCXiUcqscv4M0aMyKA/pubhtml)
 ### Back-End
 
 #### API Priorities
