@@ -60,3 +60,5 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 [Project Requirements](https://docs.google.com/document/d/1Wx7JWBxYVbGF7jDNeWtxHJJYDf5gXxUea7MczL0NHVA/edit?usp=sharing)
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1IOdFqSR4RGqCr9P1N9BQ26uVncmaUY5HI76kmM8yRlw/edit?usp=sharing)
+
+[PERT Chart](https://drive.google.com/file/d/1N2MA5bc7OTc3-8fuvwWxlJeyEL7GAoln/view?usp=sharing)
