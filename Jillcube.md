@@ -36,7 +36,7 @@ Frontend will be in Vue.js. If we decide to make the games in Unity, we may expe
 2. [Org Chart](https://drive.google.com/file/d/17XBQDGPoZ8UMaGfG_9jTbg8kxYfNNQjL/view?usp=sharing)<br>
 2.1 [Org Chart Duties](https://docs.google.com/document/d/1h-CaMeBKDUBUzbQEA4ZxB3wsnv6m3AoVcAwodeCpLMo/edit?usp=sharing)
 3. [Requirements](https://docs.google.com/document/d/1uakfUdD5GRM6iuMaZ8KLme-WYmtODe508yJfScfl9ZQ/edit?usp=sharing)
-4. [Gantt Chart](https://lucid.app/lucidchart/invitations/accept/5256aeae-f794-46a5-8373-f88cc7161ab5)
+4. [Gantt Chart](https://lucid.app/lucidchart/invitations/accept/5256aeae-f794-46a5-8373-f88cc7161ab5)<br>
 4.1 [Pert Chart](https://lucid.app/lucidchart/invitations/accept/1095a751-555f-4ced-8e0d-f86a3167fc3e)
 
 
