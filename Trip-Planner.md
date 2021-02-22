@@ -31,6 +31,7 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * Usability testing
 * Finalize wireframe
 * Frontend dev
+* Everything else
 
 ### Tech stack
 * Vuejs
