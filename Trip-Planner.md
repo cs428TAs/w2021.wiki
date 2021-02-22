@@ -34,7 +34,7 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 
 ### Tech stack
 * Vuejs
-* undecided
+* Nodejs
 
 ### Official Team, Roles and Responsibilities
 
