@@ -3,6 +3,7 @@
 * [Project Requirements](https://docs.google.com/document/d/17KzwPxKdsFiAiCKqX-MvpJMCQLcOQAdjBgbwJOWR_0I/edit) 
 * [PERT chart](https://drive.google.com/file/d/17spzRw3c5ZzhrlVCZQZCjUCoOfRhWt__/view?usp=sharing)
 * [GANT chart](https://docs.google.com/spreadsheets/d/1gJkegb2QnxxaqIDy8fph6a6GXW3o3yyMjDxo7if63_w/edit?usp=sharing)
+* [Architecture](https://docs.google.com/document/d/1WRkDPMyb401UunJskvIVmP5cNcSaF4lhFR1xHRFvpKs/edit?usp=sharing)
 
 ### Status Reports
 * [Feb 1 - Feb 7 (#1)](https://docs.google.com/spreadsheets/d/12fAudB0ZI0Oxu4lXP_CPovpamaKhVfO9r5rnfHQfUhg/edit?usp=sharing)
