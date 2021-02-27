@@ -35,6 +35,7 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 
 ### Tech stack
 * Vuejs
+* Express
 * Nodejs
 
 ### Official Team, Roles and Responsibilities
@@ -80,3 +81,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * [Project requirements](https://docs.google.com/document/d/1sS6TkUue7dZf1-Zt7tc_JNDzM4pJuscEpBVPqFEXFRA/edit?usp=sharing)
 * [Pert Chart](https://lucid.app/lucidchart/f0cd0a26-69ef-464b-8c85-a4c067bccfde/view?page=0_0#)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1ZWMoYPClsOIeWq7zXXMbCBrdqfjImxwPDKI1YCrv4GI/edit?usp=sharing)
+* [Architecture and Design](https://docs.google.com/document/d/1rO0SRJWZ3CUued4dtJtrfaAJljJUBrf3PdzbqbXhLXk/edit?usp=sharing)
