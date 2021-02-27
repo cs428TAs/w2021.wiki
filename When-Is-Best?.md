@@ -11,6 +11,7 @@
   2. [Project Requirements](https://docs.google.com/document/d/1a2CD767nEv0hqfAI-cgB77XU2CZWpvu7xkcYtIFNK9E/edit?usp=sharing)
   3. [Pert Chart](https://drive.google.com/file/d/1ill0cr6iwI3OLS3bT54DoahnSOM0OhfN/view?usp=sharing)
   4. [Gant Chart](https://docs.google.com/spreadsheets/d/1ahAms4K6EdveWDDfwNknhTbt8B1YY6YtuSlLkKsH_NA/edit?usp=sharing)
+  5. [Architecture & Design](https://drive.google.com/file/d/1WZ6sdpedJT8ABRcBjB0nAZnRIeNJDbFF/view?usp=sharing)
 
 # The Past
 
