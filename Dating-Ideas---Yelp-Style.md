@@ -16,6 +16,8 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 [Weekly Status Report 2/20](https://docs.google.com/spreadsheets/d/e/2PACX-1vQUY6FmG8AnhANol5IOTJnEEVL52HUgNHPGdxZiI8VT63h-a_KSgnwJrVIjzidCL0YY9Y_OqN9vxVTQ/pubhtml)
 
+[Weekly Status Report 2/27](https://docs.google.com/spreadsheets/d/e/2PACX-1vRHqDdcAmc0qRnIsxDI-Qbz3R1CQDKFB78PnZc436rG5c2pC92U5R1XgHZuHCfwd1iJb9P5fdBp1wJF/pubhtml)
+
 ## Project Team
 
 ![Organizational Chart](https://docs.google.com/drawings/d/e/2PACX-1vR8rDc-qPd6A_biARAb1HrZjiwzEiAaytUhIAuYRJTCl9Y6oV8IB6GTPFUAsTGjkCHtd4EQdAdEO-sg/pub?w=720&h=540)
@@ -35,6 +37,10 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 [PERT Chart](https://drive.google.com/file/d/1SRrVSGnvSeXqM0rMLB2LqPg6D6IZr77R/view?usp=sharing)
 
 [Gannt Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vT4rdQqdoDY63dlEt9tb1JF-QsdtWzrZGqdmmpCoJtb9QMA_dwBYavuEkZ6bRJCXiUcqscv4M0aMyKA/pubhtml)
+
+## Architecture and Design
+[Architecture and Design](https://docs.google.com/document/d/e/2PACX-1vR0mULbbhbDkHOf9FDNSMlsrBJym15W7Bve6Gg2zGMpgn_Qw84IoF-m0CnjtAa6d3fWcSRp3j89A2TW/pub)
+
 ### Back-End
 
 #### API Priorities
