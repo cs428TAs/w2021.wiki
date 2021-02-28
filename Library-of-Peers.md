@@ -52,6 +52,7 @@ Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more fea
 2. [Requirements](https://docs.google.com/spreadsheets/d/1MiJBsG4lmiIKYVXaBiGn5zciwaYpNgDlByQK0nXOunc/edit?usp=sharing)
 3. [PERT Chart](https://lucid.app/documents/view/53a43437-0a21-482d-88c2-d97d1b5d255d)
 4. [Gantt Chart](https://lucid.app/documents/view/128a34f8-572e-4041-b4d3-706b6f725ae1)
+5. [Architecture Document](https://docs.google.com/document/d/1RzvawWxg-DQEYu5thtlGVaBJRjBld1o2mxj9cNAu_r8/edit?usp=sharing)
 
 ## Status Reports
 
