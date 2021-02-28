@@ -27,6 +27,7 @@ Team Members: Nathan Constantino, Jon Meilstrup, Adam Johnson, Evan Jones, Chris
 3. [Project Requirements](https://docs.google.com/document/d/1DamoIlxQUWp_JnFnV9LOS3_Id6DEGrE7-B8XhbKneMg/edit)
 4. [PERT Chart](https://drive.google.com/file/d/1l9-v7mQC8PKD61UBg_rMGoZKWOXUhcY2/view?usp=sharing)
    [Gantt Chart](https://drive.google.com/file/d/1XLOB_sBXyrR6-loSoCB9VzbJbO_xCTUN/view?usp=sharing)
+5. [Architecture & Design] (https://docs.google.com/document/d/1MtRGAaIK0uwgeB6w1QFSUPlfA99bQqkVA0hga-223WQ/edit?usp=sharing)
 
 ## Status Reports
 1. [02/05/2021](https://drive.google.com/file/d/1WjfL_8KbcYrY-orrySDFaNvPqkJWHNuW/view?usp=sharing)
