@@ -31,7 +31,7 @@ Jillcube (name subject to change) is a simple implementation of this same patter
 2.1 [Org Chart Duties](https://docs.google.com/document/d/1h-CaMeBKDUBUzbQEA4ZxB3wsnv6m3AoVcAwodeCpLMo/edit?usp=sharing)
 3. [Requirements](https://docs.google.com/document/d/1uakfUdD5GRM6iuMaZ8KLme-WYmtODe508yJfScfl9ZQ/edit?usp=sharing)
 4. [Gantt Chart](https://drive.google.com/file/d/1Shz9cTH1K3imRLcAkT6Ifnm2EzXXd0sX/view?usp=sharing)<br>
-4.1 [Pert Chart](https://drive.google.com/file/d/1HKFzbd3ZtC3aWMcb5SLcDdBfRHidRoPd/view?usp=sharing)
+4.1 [Pert Chart](https://drive.google.com/file/d/1HKFzbd3ZtC3aWMcb5SLcDdBfRHidRoPd/view?usp=sharing)<br>
 5 [Architecture](#architecture)
 
 
