@@ -65,4 +65,4 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 [PERT Chart](https://drive.google.com/file/d/1N2MA5bc7OTc3-8fuvwWxlJeyEL7GAoln/view?usp=sharing)
 
-[Design and Architecture] (https://docs.google.com/document/d/1H3StAdOI5K4cvq6F_wMbwbUvR38z3YDBuP_5NesdOic/edit?usp=sharing)
+[Design and Architecture](https://docs.google.com/document/d/1H3StAdOI5K4cvq6F_wMbwbUvR38z3YDBuP_5NesdOic/edit?usp=sharing)
