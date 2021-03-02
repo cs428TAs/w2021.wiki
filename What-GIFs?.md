@@ -29,9 +29,11 @@ Features they want:
 * [Requirements](https://docs.google.com/document/d/1rQwM_8tsK_BscNMwj2wriTBEvJEM_FOfBNx-ZjehIEA/edit?usp=sharing)
 * [GANTT Chart](https://docs.google.com/spreadsheets/d/1UsVPQt-SjnIBbhbXOp046gxAVhVo3fjguBkhY0IgCSE/edit?usp=sharing) & [PERT Chart](https://drive.google.com/file/d/1qWjHOeaYterbsZ3JAyoEVRGd2xdxMo2G/view?usp=sharing)
 * [Architecture Document, Architecture Diagram, Datastore Diagram, & API Contract](https://docs.google.com/document/d/1Vwh_Lnw4gNYJIyxBAPW5NVJEya-PhqHtqr2s3EfDqpo/edit)
+* [Test Plan](https://docs.google.com/document/d/111Y6YwVhcFxyqa--9ZzYk8j6J_SvUOzIOVEhhgDXOZY/edit?usp=sharing)
 
 # Weekly Status Reports
 * [Week 1](https://drive.google.com/file/d/1cIq_6YQlc8fkLPpD_8rJUOUPjjFLIrzz/view?usp=sharing)
 * [Week 2](https://drive.google.com/file/d/1FBcpwIvHMfA1m8OksfnQyDCq42zjhUZT/view?usp=sharing)
 * [Week 3](https://drive.google.com/file/d/1duT8TAnTjOTbjlvCVE1B2pAxODZOKF6Q/view?usp=sharing)
 * [Week 4](https://drive.google.com/file/d/11OeNAvW-uVZZWB_UU8CUymLSTe5vgCsn/view?usp=sharing)
+* [Week 5](https://drive.google.com/file/d/1JzNrGiF7tqJEnuqasbKb_quajl5boZmq/view?usp=sharing)
