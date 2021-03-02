@@ -82,3 +82,4 @@ The vast majority of vacationers don't want to plan their trip hour by hour, but
 * [Pert Chart](https://lucid.app/lucidchart/f0cd0a26-69ef-464b-8c85-a4c067bccfde/view?page=0_0#)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1ZWMoYPClsOIeWq7zXXMbCBrdqfjImxwPDKI1YCrv4GI/edit?usp=sharing)
 * [Architecture and Design](https://docs.google.com/document/d/1rO0SRJWZ3CUued4dtJtrfaAJljJUBrf3PdzbqbXhLXk/edit?usp=sharing)
+* [Test Plan](https://docs.google.com/document/d/1zzO9X9LGrAYGWWOhV4DR0Szjp2K0BTmT4sZpkPAdXDo/edit?usp=sharing)
