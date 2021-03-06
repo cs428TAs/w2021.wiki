@@ -18,6 +18,8 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 [Weekly Status Report 2/27](https://docs.google.com/spreadsheets/d/e/2PACX-1vRHqDdcAmc0qRnIsxDI-Qbz3R1CQDKFB78PnZc436rG5c2pC92U5R1XgHZuHCfwd1iJb9P5fdBp1wJF/pubhtml)
 
+[Weekly Status Report 3/6](https://docs.google.com/spreadsheets/d/e/2PACX-1vSsdNNktTcMVWVXHbCyjlbbLxl3Y2cZcPkTrpbz0G2PfoDQmG8Qv1pW3oPlpZ4PNWgneugpEvTbTGCq/pubhtml)
+
 ## Project Team
 
 ![Organizational Chart](https://docs.google.com/drawings/d/e/2PACX-1vR8rDc-qPd6A_biARAb1HrZjiwzEiAaytUhIAuYRJTCl9Y6oV8IB6GTPFUAsTGjkCHtd4EQdAdEO-sg/pub?w=720&h=540)
@@ -40,6 +42,9 @@ This app should be able to filter locations/ideas based on one's dating needs, w
 
 ## Architecture and Design
 [Architecture and Design](https://docs.google.com/document/d/e/2PACX-1vR0mULbbhbDkHOf9FDNSMlsrBJym15W7Bve6Gg2zGMpgn_Qw84IoF-m0CnjtAa6d3fWcSRp3j89A2TW/pub)
+
+## Quality Assurance Plan
+[Quality Assurance Plan](https://docs.google.com/document/d/e/2PACX-1vSRiLaAaRtCihQRVkNOnI0VOECXOnWr_82q-GsHJ8Hl09yLx98I0ZFsEGD1OXLGDsIEZOpFhbfZ-IEz/pub)
 
 ### Back-End
 
