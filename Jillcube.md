@@ -33,6 +33,7 @@ Jillcube (name subject to change) is a simple implementation of this same patter
 4. [Gantt Chart](https://drive.google.com/file/d/1Shz9cTH1K3imRLcAkT6Ifnm2EzXXd0sX/view?usp=sharing)<br>
 4.1 [Pert Chart](https://drive.google.com/file/d/1HKFzbd3ZtC3aWMcb5SLcDdBfRHidRoPd/view?usp=sharing)
 5. [Architecture](#architecture)<br>
+6. [Test Plan](https://docs.google.com/document/d/1JFjYt0xhB113wrZrZet2XzPgTHWCBALYy5CCoGxLO5k/edit)
 
 
 # Status Reports
