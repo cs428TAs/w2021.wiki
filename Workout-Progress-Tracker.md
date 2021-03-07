@@ -55,6 +55,8 @@ I recently started going to the gym a lot more frequently and sometimes it's har
 
 [Status Report 2/27](https://docs.google.com/spreadsheets/d/10MBRAE0lBC16LBCdyGxJOHUYq7la3jyjB-ztZmegsP8/edit?usp=sharing)
 
+[Status Report 3/06](https://docs.google.com/spreadsheets/d/1m7c0ErvrqKxWDvrASYaAO4ZrQsrKW0gWXSD9_48Nl78/edit?usp=sharing)
+
 
 ## Deliverables
 [Organization Chart](https://drive.google.com/file/d/1cgtbqud4kn3Z9hUAMxYVDuGsvPgjM15W/view?usp=sharing)
