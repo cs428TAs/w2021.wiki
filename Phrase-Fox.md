@@ -27,7 +27,7 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 * [PERT Chart](https://drive.google.com/file/d/1pdl_OE4ogyaVa8TDFuFPrRhGeGfBmSAW/view?usp=sharing) & [Gantt Chart](https://drive.google.com/file/d/17HiXdr2JeHYdBJCVq15pLE40mx7CpRia/view?usp=sharing)
 * [Architecture & Design Documents](https://docs.google.com/document/d/1aGxnO8H_0F4wUjwmPLVUTj94WoFHfe2C0xWp4I2wi5o/edit?usp=sharing)
 * [Test Plan/SQA](https://docs.google.com/document/d/1WvphQdCNunJ2OSUqfdwVsP8OovLAI_B929ts1Viq30o/edit?usp=sharing)
-* Code Review
+* [Code Review](https://docs.google.com/document/d/1WvphQdCNunJ2OSUqfdwVsP8OovLAI_B929ts1Viq30o/edit#)
 
 ## Status Reports
 
