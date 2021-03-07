@@ -4,6 +4,7 @@
   2. [2/13 (Week 2) Status Report](https://drive.google.com/file/d/1X9N_qZlH6WrIOTNazPbcQa0up6Gbv109/view?usp=sharing)
   3. [2/20 (Week 3) Status Report](https://drive.google.com/file/d/1mLtzXlq-9zw1fDSe1IUPiOs0H0AENx8r/view?usp=sharing)
   4. [2/27 (Week 4) Status Report](https://drive.google.com/file/d/1drp0FKyFrJRamCLIkYZckbA9Y0APv1Fq/view?usp=sharing)
+  5. [3/6 (Week 5) Status Report](https://drive.google.com/file/d/1P47zAnmvf4wf2ctdpIPQm078foXpEx_7/view?usp=sharing)
 
 # Deliverables
 
@@ -12,6 +13,7 @@
   3. [Pert Chart](https://drive.google.com/file/d/1ill0cr6iwI3OLS3bT54DoahnSOM0OhfN/view?usp=sharing)
   4. [Gant Chart](https://docs.google.com/spreadsheets/d/1ahAms4K6EdveWDDfwNknhTbt8B1YY6YtuSlLkKsH_NA/edit?usp=sharing)
   5. [Architecture & Design](https://drive.google.com/file/d/1WZ6sdpedJT8ABRcBjB0nAZnRIeNJDbFF/view?usp=sharing) and [(Text)](https://docs.google.com/document/d/1g_kKiZqgczzrS_K8TwkqUSKC_d5ft9vs2KVj1b-Du40/edit?usp=sharing)
+  6. [test/SQA](https://docs.google.com/document/d/1SsQjM4boAl1tjphSwpYALtCI3uetPH_muTqABTBdyOI/edit?usp=sharing)
 
 # The Past
 
