@@ -38,3 +38,4 @@ Features they want:
 * [Week 4](https://drive.google.com/file/d/11OeNAvW-uVZZWB_UU8CUymLSTe5vgCsn/view?usp=sharing)
 * [Week 5](https://drive.google.com/file/d/1JzNrGiF7tqJEnuqasbKb_quajl5boZmq/view?usp=sharing)
 * [Week 6](https://drive.google.com/file/d/1B_eb_jJqyKCKEucI3yd1v8ZeBZAx-sz8/view?usp=sharing)
+* [Week 7](https://drive.google.com/file/d/1D02msFLK-nOcYVB0fV89wmq6t-OBpeBY/view?usp=sharing)
