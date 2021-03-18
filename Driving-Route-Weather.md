@@ -13,6 +13,8 @@
 * [Feb 21 - Feb 27 (#4)](https://docs.google.com/spreadsheets/d/1-UNE1T-hHTsJu18-5SJqwqmsUT8kzi14jI9CgQg9z9I/edit#gid=1291793589)
 * [Feb 28 - March 6 (#5)](https://docs.google.com/spreadsheets/d/19-odUnTxmBhRt_XQsN4SW7dRXM_W4rjbDitzcQuh8bc/edit?usp=sharing)
 * [March 7 - March 13 (#6)](https://docs.google.com/spreadsheets/d/1gbfrQfW86P9KbiRwvC5rjxjbUDAgnZPQCYeBRjIYzuE/edit?usp=sharing)
+* [March 14 - March 20 (#7)](https://docs.google.com/spreadsheets/d/1SufZuQn2Y4QKuAtFMo-Kn2Of96JACMIzQXETNiiDwAU/edit?usp=sharing)
+
 
 ### The Problem
 I would like to drive from Provo to California but there's no way I'm going look on the map and check every city's weather between source and destination. There really isn't any other competition out there
