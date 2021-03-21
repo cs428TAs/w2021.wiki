@@ -27,7 +27,6 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 * [PERT Chart](https://drive.google.com/file/d/1pdl_OE4ogyaVa8TDFuFPrRhGeGfBmSAW/view?usp=sharing) & [Gantt Chart](https://drive.google.com/file/d/17HiXdr2JeHYdBJCVq15pLE40mx7CpRia/view?usp=sharing)
 * [Architecture & Design Documents](https://docs.google.com/document/d/1aGxnO8H_0F4wUjwmPLVUTj94WoFHfe2C0xWp4I2wi5o/edit?usp=sharing)
 * [Test Plan/SQA](https://docs.google.com/document/d/1WvphQdCNunJ2OSUqfdwVsP8OovLAI_B929ts1Viq30o/edit?usp=sharing)
-* Code Review
 
 ## Status Reports
 
@@ -37,7 +36,7 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 4. [Feb 27th](https://drive.google.com/file/d/1c4kBvp4U7qnR6oXgut1dwitedi0UUyBN/view?usp=sharing)
 5. [March 6th](https://drive.google.com/file/d/1RiqesDuELzx2zOxtb1zH6iiGEiabWLqf/view?usp=sharing)
 6. [March 13th](https://drive.google.com/file/d/1a66ovpscUai-PzV7aUO4hCqW9zCmD8a8/view?usp=sharing)
-7. March 20th
+7. [March 20th](https://drive.google.com/file/d/1Rd3Ojd4-E7OKkWPQNRjMx2n1WSDiBMmG/view?usp=sharing)
 8. March 27th
 9. April 3rd
 10. April 10th
