@@ -37,9 +37,9 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 5. [March 6th](https://drive.google.com/file/d/1RiqesDuELzx2zOxtb1zH6iiGEiabWLqf/view?usp=sharing)
 6. [March 13th](https://drive.google.com/file/d/1a66ovpscUai-PzV7aUO4hCqW9zCmD8a8/view?usp=sharing)
 7. [March 20th](https://drive.google.com/file/d/1Rd3Ojd4-E7OKkWPQNRjMx2n1WSDiBMmG/view?usp=sharing)
-8. March 27th
-9. April 3rd
-10. April 10th
+8. [March 27th](https://drive.google.com/file/d/1rDxWezU9qkutIaxzzK8tJyD1Hnhw7nwe/view?usp=sharing)
+9. [April 3rd](https://drive.google.com/file/d/13UFBUuxzjjsnutcXkd3rGUNpYiCriIii/view?usp=sharing)
+10. [April 10th](https://drive.google.com/file/d/1EhtpSrbVGot3aJ-qJASb3cwWAhoDR9eU/view?usp=sharing)
 
 ## Roles and Responsibilities
 
