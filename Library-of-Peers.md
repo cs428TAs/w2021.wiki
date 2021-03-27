@@ -64,6 +64,7 @@ Ideas: Flutter for the app, maybe website first, maybe stage 2.5 that's more fea
 5. [Mar 6](https://drive.google.com/file/d/1g4VscwG5IqC8vdLCqWFp4nS0s_gcHB8W/view?usp=sharing)
 6. [Mar 13](https://drive.google.com/file/d/1LdYh-ffLsSwwUPzfuNvFSM6--ytrzUVr/view?usp=sharing)
 7. [Mar 20](https://drive.google.com/file/d/1nXmIwbJjGVzmApPoyP3PDFcRFHIcX1qg/view?usp=sharing)
+8. [Mar 27](https://drive.google.com/file/d/1vO3ydtERKwRLIS25RicrjE2fx5uFZPeo/view?usp=sharing)
 
 ## Roles
 
