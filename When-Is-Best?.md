@@ -7,6 +7,7 @@
   5. [3/6 (Week 5) Status Report](https://drive.google.com/file/d/1P47zAnmvf4wf2ctdpIPQm078foXpEx_7/view?usp=sharing)
   6. [3/13 (Week 6) Status Report](https://drive.google.com/file/d/1LFBNZslIHh34Rm5YgQ3ZHj_AGn-6kvoI/view?usp=sharing)
   7. [3/20 (Week 7) Status Report](https://drive.google.com/file/d/1OauzQCnI2YF6yyX7OKyspPiorKXrR_QI/view?usp=sharing)
+  8. [3/27 (Week 8) Status Report](https://drive.google.com/file/d/1Vk8wPSK4EQDBAFaXgcF-oBGZuRt5kdBe/view?usp=sharing)
 
 # Deliverables
 
