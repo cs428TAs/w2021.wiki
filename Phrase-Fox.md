@@ -24,7 +24,7 @@ The source code for PhraseFox can be found at the following [GitHub Page](https:
 
 * [Org Chart](https://drive.google.com/file/d/1x0CnppKYvkJAc6EHyof2Z82_miw35EVT/view?usp=sharing)
 * [Project Requirements](https://docs.google.com/document/d/1cHUvg3cpL4wX12MbxWP4HWSi4dIYPqoTlNGZN-yuEkI/edit?usp=sharing)
-* [PERT Chart](https://drive.google.com/file/d/1pdl_OE4ogyaVa8TDFuFPrRhGeGfBmSAW/view?usp=sharing) & [Gantt Chart](https://drive.google.com/file/d/17HiXdr2JeHYdBJCVq15pLE40mx7CpRia/view?usp=sharing)
+* [PERT Chart](https://drive.google.com/file/d/1pdl_OE4ogyaVa8TDFuFPrRhGeGfBmSAW/view?usp=sharing) & [Gantt Chart](https://lucid.app/lucidchart/invitations/accept/153cff0b-a51e-4e87-a1d5-9259b6e9566f?viewport_loc=-9%2C545%2C2067%2C1048%2C_ztcqBzOF~tP)
 * [Architecture & Design Documents](https://docs.google.com/document/d/1aGxnO8H_0F4wUjwmPLVUTj94WoFHfe2C0xWp4I2wi5o/edit?usp=sharing)
 * [Test Plan/SQA](https://docs.google.com/document/d/1WvphQdCNunJ2OSUqfdwVsP8OovLAI_B929ts1Viq30o/edit?usp=sharing)
 
