@@ -16,6 +16,7 @@
 * [March 14 - March 20 (#7)](https://docs.google.com/spreadsheets/d/1SufZuQn2Y4QKuAtFMo-Kn2Of96JACMIzQXETNiiDwAU/edit?usp=sharing)
 * [March 21 - March 27 (#8)](https://docs.google.com/spreadsheets/d/1cQS-s7F5kc8-iKkthbKJAdHJK3nkynsQ5Fqx083bi38/edit?usp=sharing)
 * [March 28 - April 3 (#9)](https://docs.google.com/spreadsheets/d/1aLm31NOMcvxXiX3YX81Z0MTQDWjjwMFPCAQimafIGKM/edit?usp=sharing)
+* [April 4 - April 10 (#9)](https://docs.google.com/spreadsheets/d/1BcuQ5vNwjGc7xSpgLXQE0HURNOj3ieQ-m7uvneeYTl8/edit?usp=sharing)
 
 
 ### The Problem
