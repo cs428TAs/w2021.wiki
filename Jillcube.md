@@ -45,7 +45,8 @@ Mar 5 [Status Report](https://docs.google.com/spreadsheets/d/1VZC4FltfxDQN40F6am
 Mar 12 [Status Report](https://docs.google.com/spreadsheets/d/1CbRz-N5u-FzKzklJ1k8xNTXMqZOxR6A_23fcRLBEMkc/edit?usp=sharing)<br>
 Mar 19 [Status Report](https://docs.google.com/spreadsheets/d/1Do42OvvmWMYp2Yvaetd6DQyD_EiVdKmib-7YcQJVG2I/edit?usp=sharing)<br>
 Mar 26 [Status Report](https://docs.google.com/spreadsheets/d/1cMmPcCsFKtNwyJa2XnJDdO_vVOocWrOZhStFJmJiZuM/edit?usp=sharing)<br>
-April 2 [Status Report](https://docs.google.com/spreadsheets/d/1O-ICb4oNjAcovx4KXcBM4AJ1JwYSfY0u-uRhAoG3Cp0/edit?usp=sharing)
+April 2 [Status Report](https://docs.google.com/spreadsheets/d/1O-ICb4oNjAcovx4KXcBM4AJ1JwYSfY0u-uRhAoG3Cp0/edit?usp=sharing)<br>
+April 9 [Status Report](https://docs.google.com/spreadsheets/d/1C-_42Yu6kYnQSjjqwvHSqgEu03VZIduKve-WiYTSjwA/edit?usp=sharing)
 
 # Architecture
 
